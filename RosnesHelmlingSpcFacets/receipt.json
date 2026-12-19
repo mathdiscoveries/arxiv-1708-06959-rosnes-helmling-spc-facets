@@ -6,7 +6,7 @@
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 108,
+      "line": 116,
       "kind": "nat_truncating_sub",
       "declaration": "RosnesHelmlingSpcFacets.IsFacetDefiningAt",
       "snippet": "Module.finrank ℝ (Submodule.span ℝ (tightDiffSet p d hd m σ)) = d * (p - 1) - 1",
@@ -20,7 +20,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 72,
+      "line": 77,
       "kind": "nat_truncating_sub",
       "declaration": "RosnesHelmlingSpcFacets.blockSlack",
       "snippet": "(∑ i : Fin (d - 1), tBlock p m σ (c ⟨i.1, Nat.lt_of_lt_of_le i.2 (Nat.sub_le d 1)⟩)) +",
@@ -48,7 +48,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 283,
+      "line": 296,
       "kind": "nat_truncating_sub",
       "declaration": "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask",
       "snippet": "t0 p m σ = 2 * (p : ℤ) - 2 ∧",
@@ -59,7 +59,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 92,
+      "line": 98,
       "kind": "nat_truncating_sub",
       "declaration": "RosnesHelmlingSpcFacets.cwDiff",
       "snippet": "fun ⟨i, a⟩ => (if c i = a then (1 : ℝ) else 0) - (if (0 : ZMod p) = a then (1 : ℝ) else 0)",
@@ -70,7 +70,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 175,
+      "line": 188,
       "kind": "nat_truncating_sub",
       "declaration": "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure",
       "snippet": "{ a : ℕ | ∃ i : ℕ, 1 ≤ i ∧ i < σ.val ∧ m (i : ZMod p) = true ∧ a = σ.val - i }))",
@@ -84,7 +84,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 195,
+      "line": 208,
       "kind": "division_operator",
       "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
       "snippet": "(B : Finset ℕ) (hB : ∀ b ∈ B, 1 ≤ b ∧ b ≤ (s - 1) / 2) :",
@@ -99,7 +99,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 205,
+      "line": 218,
       "kind": "junk_value_api",
       "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
       "api": "Nat.card",
@@ -128,7 +128,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 195,
+      "line": 208,
       "kind": "nat_truncating_sub",
       "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
       "snippet": "(B : Finset ℕ) (hB : ∀ b ∈ B, 1 ≤ b ∧ b ≤ (s - 1) / 2) :",
@@ -142,7 +142,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 60,
+      "line": 65,
       "kind": "nat_truncating_sub",
       "declaration": "RosnesHelmlingSpcFacets.tBlock",
       "snippet": "t0 p m (j + k) - t0 p m k",
@@ -153,7 +153,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 244,
+      "line": 257,
       "kind": "junk_value_api",
       "declaration": "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19",
       "api": "Nat.card",
@@ -188,28 +188,28 @@
   "spec_file": "Challenge.lean",
   "sanity_file": "RosnesHelmlingSpcFacets/Sanity.lean",
   "source_files": 10,
-  "sources_sha256": "1013c712fca7c960a7db337c40bf459659d403caae1a27807c88875fe5dbdaf7",
+  "sources_sha256": "7f9a2d93b9ddad3b84c06ffaf9056f964f642c3b28485a0fec7dbb6c3b4dcba3",
   "per_file_sha256": {
     "RosnesHelmlingSpcFacets.lean": "3602667a31385e84038002344634312f578a168c10515f034b665ef435a35829",
-    "RosnesHelmlingSpcFacets/Assembly.lean": "090e67246480877678d4c6d5cd8c7e8032b5cff380b5dbea73a9a994e6509660",
+    "RosnesHelmlingSpcFacets/Assembly.lean": "e609c82db2907edc159a8c011e7c9aa30941887e2aed6fe6cf6e0ac3ef1edcaa",
     "RosnesHelmlingSpcFacets/Basic.lean": "210fc0e8b2f31afaa8b0466d05ad84750e8151b6e9c11eab80124243bd0cf770",
     "RosnesHelmlingSpcFacets/CaseB.lean": "4977ee0e82acb0db564ee7ecdaacc63cced079ade83070a167d28840300fc93e",
-    "RosnesHelmlingSpcFacets/Census.lean": "62a2e06735f12fbb9878c1695f4d303e3d996cf9d171eb7dbdf845845b4736c9",
-    "RosnesHelmlingSpcFacets/Defs.lean": "afd55c903cf5fda9f5f540b111acf00042771d005cb810022bfbac56d165ac53",
+    "RosnesHelmlingSpcFacets/Census.lean": "4d2dcdfc06043c40ea822c4df1b681bc19eaa8416fd2c236802e518fe1a48ce7",
+    "RosnesHelmlingSpcFacets/Defs.lean": "18822e2bb5503c46b22b13412e83fe34549695ffb9544e16fc675ecfc6ca3092",
     "RosnesHelmlingSpcFacets/Sanity.lean": "4c655d1ee1ee71b636f50ad0b00d711c2e431dfd457fe219d646434bb8ff9b46",
-    "RosnesHelmlingSpcFacets/TargetBridge.lean": "985b7c50cf97ad7acb300cae5477865924968408df95a3e5931c3198621bc542",
+    "RosnesHelmlingSpcFacets/TargetBridge.lean": "2bb910422f9968c368bcd85a3029f58d8924c0908d069998ccac33b272007b5a",
     "RosnesHelmlingSpcFacets/Verify.lean": "8b942f00cf7433d05c2fbc12856d1ea9dac36305d699e8c59225b04063e0bc05",
     "RosnesHelmlingSpcFacets/WitnessP11.lean": "7d029819c628e12c3cf54f1fd36bbc909de67404821156c37a95eb6a6d2d9f7b"
   },
   "inputs_sha256": {
     "RosnesHelmlingSpcFacets/Verify.lean": "8b942f00cf7433d05c2fbc12856d1ea9dac36305d699e8c59225b04063e0bc05",
     "RosnesHelmlingSpcFacets.lean": "3602667a31385e84038002344634312f578a168c10515f034b665ef435a35829",
-    "RosnesHelmlingSpcFacets/Assembly.lean": "090e67246480877678d4c6d5cd8c7e8032b5cff380b5dbea73a9a994e6509660",
+    "RosnesHelmlingSpcFacets/Assembly.lean": "e609c82db2907edc159a8c011e7c9aa30941887e2aed6fe6cf6e0ac3ef1edcaa",
     "RosnesHelmlingSpcFacets/Basic.lean": "210fc0e8b2f31afaa8b0466d05ad84750e8151b6e9c11eab80124243bd0cf770",
     "RosnesHelmlingSpcFacets/CaseB.lean": "4977ee0e82acb0db564ee7ecdaacc63cced079ade83070a167d28840300fc93e",
-    "RosnesHelmlingSpcFacets/Census.lean": "62a2e06735f12fbb9878c1695f4d303e3d996cf9d171eb7dbdf845845b4736c9",
-    "RosnesHelmlingSpcFacets/Defs.lean": "afd55c903cf5fda9f5f540b111acf00042771d005cb810022bfbac56d165ac53",
-    "RosnesHelmlingSpcFacets/TargetBridge.lean": "985b7c50cf97ad7acb300cae5477865924968408df95a3e5931c3198621bc542",
+    "RosnesHelmlingSpcFacets/Census.lean": "4d2dcdfc06043c40ea822c4df1b681bc19eaa8416fd2c236802e518fe1a48ce7",
+    "RosnesHelmlingSpcFacets/Defs.lean": "18822e2bb5503c46b22b13412e83fe34549695ffb9544e16fc675ecfc6ca3092",
+    "RosnesHelmlingSpcFacets/TargetBridge.lean": "2bb910422f9968c368bcd85a3029f58d8924c0908d069998ccac33b272007b5a",
     "RosnesHelmlingSpcFacets/WitnessP11.lean": "7d029819c628e12c3cf54f1fd36bbc909de67404821156c37a95eb6a6d2d9f7b",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
     "lake-manifest.json": "cc00d07aad1c5e482146b511b6727c590055923015d675305fa4303f9142e5ec"

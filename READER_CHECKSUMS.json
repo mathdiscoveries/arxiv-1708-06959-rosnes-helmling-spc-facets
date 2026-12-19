@@ -19,6 +19,98 @@
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "Challenge.lean",
+      "source_sha256": "f705ffeb287fc0ec8f06035865c3d66ba2b0d9f1c913f84cb8dd29518743dbab",
+      "source_lines": 302,
+      "reader_sha256": "f705ffeb287fc0ec8f06035865c3d66ba2b0d9f1c913f84cb8dd29518743dbab",
+      "reader_lines": 302,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "b0944fa927eea4b7d51eacd40c6a2c947e6f11f69f804c8dddde4cf46d97b9c0",
+      "dossier_code_sha256": "0931696111dfa2053e28bb6bc5b60e35be2c9a0808c29eb09c1e3395a80f6b4b",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "README.md",
       "source_sha256": "63cab8d63efb115bcae29e67c44ed59fcd189ee83208622714649536eccf1222",
       "source_lines": 67,
@@ -27,18 +119,241 @@
       "summary": "reader checksum note added"
     },
     {
+      "path": "RosnesHelmlingSpcFacets/Assembly.lean",
+      "source_sha256": "e609c82db2907edc159a8c011e7c9aa30941887e2aed6fe6cf6e0ac3ef1edcaa",
+      "source_lines": 708,
+      "reader_sha256": "e609c82db2907edc159a8c011e7c9aa30941887e2aed6fe6cf6e0ac3ef1edcaa",
+      "reader_lines": 708,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "090e67246480877678d4c6d5cd8c7e8032b5cff380b5dbea73a9a994e6509660",
+      "dossier_code_sha256": "cb0d4cb66d0ee6b38f4e2b54574158d07b47b9aa05715416dbd030bf259a8ef4",
+      "dossier_doc_slots": [
+        [
+          22,
+          false,
+          "mod_doc"
+        ],
+        [
+          544,
+          false,
+          "decl_doc"
+        ],
+        [
+          555,
+          false,
+          "decl_doc"
+        ],
+        [
+          568,
+          false,
+          "decl_doc"
+        ],
+        [
+          578,
+          false,
+          "decl_doc"
+        ],
+        [
+          586,
+          false,
+          "decl_doc"
+        ],
+        [
+          607,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "RosnesHelmlingSpcFacets/Census.lean",
+      "source_sha256": "4d2dcdfc06043c40ea822c4df1b681bc19eaa8416fd2c236802e518fe1a48ce7",
+      "source_lines": 1541,
+      "reader_sha256": "4d2dcdfc06043c40ea822c4df1b681bc19eaa8416fd2c236802e518fe1a48ce7",
+      "reader_lines": 1541,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "62a2e06735f12fbb9878c1695f4d303e3d996cf9d171eb7dbdf845845b4736c9",
+      "dossier_code_sha256": "826c94470c63ba7e4dca05f8714867899eaaa1018e75be964819c41e0c625043",
+      "dossier_doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          630,
+          false,
+          "decl_doc"
+        ],
+        [
+          949,
+          false,
+          "mod_doc"
+        ],
+        [
+          1400,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "RosnesHelmlingSpcFacets/Defs.lean",
+      "source_sha256": "18822e2bb5503c46b22b13412e83fe34549695ffb9544e16fc675ecfc6ca3092",
+      "source_lines": 95,
+      "reader_sha256": "18822e2bb5503c46b22b13412e83fe34549695ffb9544e16fc675ecfc6ca3092",
+      "reader_lines": 95,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "afd55c903cf5fda9f5f540b111acf00042771d005cb810022bfbac56d165ac53",
+      "dossier_code_sha256": "910fb2b0c0200f44c1a4028eed1d93e6bf17cdd7c2f7479268e0ee86dda72ca4",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "RosnesHelmlingSpcFacets/TargetBridge.lean",
+      "source_sha256": "2bb910422f9968c368bcd85a3029f58d8924c0908d069998ccac33b272007b5a",
+      "source_lines": 158,
+      "reader_sha256": "2bb910422f9968c368bcd85a3029f58d8924c0908d069998ccac33b272007b5a",
+      "reader_lines": 158,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "985b7c50cf97ad7acb300cae5477865924968408df95a3e5931c3198621bc542",
+      "dossier_code_sha256": "7e97fc2ce3d529d1854cf8bb5f9c2f1022907e4dc1f1957acda801d4f5c7f2d5",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
       "path": "RosnesHelmlingSpcFacets/fidelity.json",
-      "source_sha256": "72800fac7a8497237b00b62a62bca4a970f5a30c750419e5c24922af6c1713df",
-      "source_lines": 254,
-      "reader_sha256": "95633bc7637e3625d2808ebd38b6cc254bcdd1d731aa9c077e4cac0c0fb7207f",
-      "reader_lines": 229,
+      "source_sha256": "42124ea44152643725613305a2fd49559a91cc6053fc2167fcdf5a80644abb3b",
+      "source_lines": 255,
+      "reader_sha256": "ba923c4ce6fa4d043e50ab33cb630c855cacd3f41627b462451b282c7fa4f61d",
+      "reader_lines": 230,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "RosnesHelmlingSpcFacets/receipt.json",
-      "source_sha256": "c03d3da8d9207b521fcf625567b867d35d3c35a113656947504c184bdfa40632",
-      "source_lines": 1662,
-      "reader_sha256": "790e6dd0c4d48abbb7daa569118dbf84835d3312dca64133ed610e3481fdcc2f",
+      "source_sha256": "4e9af841ca6a5d807e77d1f71ced824fe1b055dcea5fd749080d54fc9c263e3c",
+      "source_lines": 1678,
+      "reader_sha256": "b3f8a432a46e7acb3312d08414ad9fb411133bbff9c390174343972aa940c4fd",
       "reader_lines": 1488,
       "summary": "standalone reader metadata export"
     },

@@ -15,9 +15,10 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 Notice of modifications: Transcribed the nine mathematical definitions and the
-statement of `rosnes_helmling_facet_iff_symmetric` from the upstream
-formal-conjectures-style target file (dropping the `FormalConjecturesUtil` import
-and `@[category ...]` metadata attributes) into namespace
+canonical tight-span rank statement of `rosnes_helmling_facet_iff_symmetric` from
+this project's own initial target specification file (authored in the Formal
+Conjectures template style with `FormalConjecturesUtil` metadata attributes
+removed; not copied from an external upstream repository) into namespace
 `RosnesHelmlingSpcFacets.OriginalTarget`, and added machine-checked definitional
 and logical equivalence bridges to `RosnesHelmlingSpcFacets.Defs` and
 `RosnesHelmlingSpcFacets.rosnes_helmling_facet_iff_symmetric`.
@@ -79,7 +80,7 @@ def tightDiffSet (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ
       blockSlack p d hd m σ c = 0 ∧
       v = cwDiff p d c }
 
-/-- Transcribed from original target: facet-defining predicate at length `d`. -/
+/-- Transcribed from this project's initial target file: canonical tight-span rank predicate at length `d`. -/
 def IsFacetDefiningAt (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ : ZMod p) : Prop :=
   Module.finrank ℝ (Submodule.span ℝ (tightDiffSet p d hd m σ)) = d * (p - 1) - 1
 

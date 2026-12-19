@@ -26,17 +26,22 @@ Linear Codes Over Prime Fields*, `arXiv:1708.06959v2` (and *IEEE Trans. Info. Th
 - `blockSlack`: Lemma 9 eq. (21) and Corollary 6 eq. (22) (`arXiv:1708.06959v2`)
 - `IsSymmetricBlockClass`: Definition 10 (`arXiv:1708.06959v2`)
 - `IsValidBlockClass`: Definition 12 and Theorem 2 (`arXiv:1708.06959v2`)
-- `IsFacetDefiningAt`: Proposition 1 and Lemma 16 (`arXiv:1708.06959v2`), extended to every
-  inequality in the class through Lemma 9 and symmetry
-- `rosnes_helmling_facet_iff_symmetric`: Conjecture 1 (`conj:facetsymmetric`) for odd primes
-  `p ≥ 3` (the binary case `p = 2` is settled in Section VI-A of `arXiv:1708.06959v2`).
+- `IsFacetDefiningAt`: tight-span rank predicate (`finrank = d(p - 1) - 1`) for the canonical
+  inequality (`blockSlack = 0`); transport to the full inequality family `Θ^m` uses cited results
+  of `arXiv:1708.06959v2` (Definition 12 / Theorem 2, Proposition 1, Lemma 9, Corollary 6, and
+  Lemma 16), which are outside Lean
+- `rosnes_helmling_facet_iff_symmetric`: canonical tight-span rank biconditional for Conjecture 1
+  (`conj:facetsymmetric`) at odd primes `p ≥ 3` (the binary case `p = 2` is settled in Section VI-A
+  of `arXiv:1708.06959v2`; transport to the full inequality family is cited outside Lean).
 - `p11_length3_facet_not_symmetric`: explicit $p = 11$ non-symmetric counterexample showing that
   validity and facet rank $29 = 3(11 - 1) - 1$ at length $d = 3$ do not imply symmetry without
   all-length validity (violated at $d = 4$ on $(10, 10, 10, 3)$ with slack $11$).
 - `isValidBlockClass_iff_not_mem_closure`: additive-submonoid validity criterion for nonzero masks
   (with the zero mask handled separately).
 - `reduced_lower_subset_counts`: reduced lower-subset completion criterion and exact valid and
-  symmetric completion counts ($2^n$ valid; unique symmetric iff $s$ is odd and $|B| + n = h$).
+  valid-symmetric completion counts: if $s \in M = \mathrm{AddSubmonoid.closure}(B)$, both counts
+  are $0$; if $s \notin M$, there are $2^n$ valid completions and a unique valid-symmetric
+  completion (count $1$, else $0$) iff $s$ is odd and $|B| + n = h$.
 - `valid_and_symmetric_counts_le_19`: exact valid and raw valid-symmetric block class counts
   directly on `IsSigma`, `IsValidBlockClass`, and `IsSymmetricBlockClass` for all seven odd primes
   $3 \le p \le 19$.
@@ -72,9 +77,10 @@ def blockSlack (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ :
   (∑ i : Fin (d - 1), tBlock p m σ (c ⟨i.1, Nat.lt_of_lt_of_le i.2 (Nat.sub_le d 1)⟩)) +
     tBlock p m 0 (c ⟨d - 1, Nat.sub_lt (Nat.lt_of_lt_of_le Nat.zero_lt_one hd) Nat.zero_lt_one⟩)
 
-/-- A basic building block class `T^m` is *valid* if `m 0 = false` and every induced
-inequality is valid on the length-`d` all-ones SPC code for all `d ≥ 3`
-(Definition 12 and Theorem 2 of `arXiv:1708.06959v2`). -/
+/-- A basic building block class `T^m` is *valid* if `m 0 = false` and the canonical
+inequality has nonpositive slack (`blockSlack ≤ 0`) on the length-`d` all-ones SPC code for all
+`d ≥ 3` (related to the full inequality family via cited Definition 12 and Theorem 2 of
+`arXiv:1708.06959v2`, outside Lean). -/
 def IsValidBlockClass (p : ℕ) [NeZero p] (m : ZMod p → Bool) (σ : ZMod p) : Prop :=
   m 0 = false ∧
   ∀ (d : ℕ) (hd : 3 ≤ d) (c : Fin d → ZMod p),
@@ -100,19 +106,26 @@ def tightDiffSet (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ
       blockSlack p d hd m σ c = 0 ∧
       v = cwDiff p d c }
 
-/-- The inequalities of class `T^m` define facets of the length-`d` all-ones SPC
-codeword polytope `P_d` (whose affine dimension is `d * (p - 1)`), i.e., the tight
-codeword differences span a subspace of dimension `d * (p - 1) - 1`
-(Proposition 1 and Lemma 16 of `arXiv:1708.06959v2`). -/
+/-- Canonical tight-span rank predicate at length `d`: the tight codeword differences
+`F_v(c) - F_v(0)` for the canonical inequality (`blockSlack c = 0`) span a real subspace of
+dimension `d * (p - 1) - 1`. Transport from this canonical rank condition to facet-definingness of
+the full inequality family `Θ^m` for `P_d` uses cited results of `arXiv:1708.06959v2`
+(Definition 12 / Theorem 2, Proposition 1, Lemma 9, Corollary 6, and Lemma 16), which are outside
+Lean. -/
 def IsFacetDefiningAt (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ : ZMod p) : Prop :=
   Module.finrank ℝ (Submodule.span ℝ (tightDiffSet p d hd m σ)) = d * (p - 1) - 1
 
 /--
-**Rosnes–Helmling Conjecture 1 (`arXiv:1708.06959v2`, `conj:facetsymmetric`):**
+**Canonical Tight-Span Rank Biconditional for Rosnes–Helmling Conjecture 1
+(`arXiv:1708.06959v2`, `conj:facetsymmetric`):**
 For every odd prime $p \ge 3$, every code length $d \ge 3$, and every valid basic
 building block class $\mathcal{T}^m$ (with maximizer $\sigma$ of $t^m_0$),
-the inequalities of $\Theta^m$ are facet-defining for the embedded all-ones SPC
-codeword polytope $\mathcal{P}_d$ if and only if $\mathcal{T}^m$ is symmetric.
+the canonical inequality satisfies the tight-span rank condition
+`IsFacetDefiningAt p d ... m σ` (dimension $d(p - 1) - 1$) if and only if
+$\mathcal{T}^m$ is symmetric. Transport from this canonical inequality to the full
+inequality family $\Theta^m$ for $\mathcal{P}_d$ relies on cited results of
+`arXiv:1708.06959v2` (Definition 12 / Theorem 2, Proposition 1, Lemma 9, Corollary 6,
+and Lemma 16), which are not formalized in Lean.
 -/
 theorem rosnes_helmling_facet_iff_symmetric
     (p : ℕ) [Fact (Nat.Prime p)] (hp : 3 ≤ p)
@@ -233,7 +246,7 @@ theorem reduced_lower_subset_counts
   sorry
 
 /--
-**Exact Valid and Raw Symmetric Class Census for Odd Primes $3 \le p \le 19$:**
+**Exact Valid and Raw Valid-Symmetric Class Census for Odd Primes $3 \le p \le 19$:**
 Stated directly on the original predicates `IsSigma`, `IsValidBlockClass`, and
 `IsSymmetricBlockClass` (including the zero mask $m \equiv \mathrm{false}$): for
 $p \in \{3, 5, 7, 11, 13, 17, 19\}$, the counts of valid and raw valid-symmetric basic building

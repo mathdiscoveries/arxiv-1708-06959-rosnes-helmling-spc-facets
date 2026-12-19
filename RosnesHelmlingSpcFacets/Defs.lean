@@ -77,10 +77,12 @@ def tightDiffSet (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ
       blockSlack p d hd m σ c = 0 ∧
       v = cwDiff p d c }
 
-/-- The inequalities of class `T^m` define facets of the length-`d` all-ones SPC
-codeword polytope `P_d` (whose affine dimension is `d * (p - 1)`), i.e., the tight
-codeword differences span a subspace of dimension `d * (p - 1) - 1`
-(Proposition 1 and Lemma 16 of `arXiv:1708.06959v2`). -/
+/-- Canonical tight-span rank predicate at length `d`: the tight codeword differences
+`F_v(c) - F_v(0)` for the canonical inequality (`blockSlack c = 0`) span a real subspace of
+dimension `d * (p - 1) - 1`. Transport from this canonical rank condition to facet-definingness of
+the full inequality family `Θ^m` for `P_d` uses cited results of `arXiv:1708.06959v2`
+(Definition 12 / Theorem 2, Proposition 1, Lemma 9, Corollary 6, and Lemma 16), which are outside
+Lean. -/
 def IsFacetDefiningAt (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ : ZMod p) : Prop :=
   Module.finrank ℝ (Submodule.span ℝ (tightDiffSet p d hd m σ)) = d * (p - 1) - 1
 

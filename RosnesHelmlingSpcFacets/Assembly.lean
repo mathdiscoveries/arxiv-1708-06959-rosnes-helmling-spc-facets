@@ -28,10 +28,13 @@ import Mathlib.Tactic.Positivity
 import Mathlib.Tactic.Ring
 
 /-!
-# Proof of Rosnes–Helmling Conjecture 1 (`RosnesHelmlingSpcFacets.Assembly`)
+# Proof of the Canonical Tight-Span Rank Biconditional (`RosnesHelmlingSpcFacets.Assembly`)
 
-Establishes both directions of Conjecture 1 (`conj:facetsymmetric`) of Rosnes and Helmling
-(`arXiv:1708.06959v2`) for every odd prime `p ≥ 3` and every code length `d ≥ 3`:
+Establishes both directions of the canonical tight-span rank biconditional (`IsFacetDefiningAt ↔
+IsSymmetricBlockClass`) for Conjecture 1 (`conj:facetsymmetric`) of Rosnes and Helmling
+(`arXiv:1708.06959v2`) for every odd prime `p ≥ 3` and every code length `d ≥ 3` (transport from
+this canonical inequality to the full inequality family `Θ^m` uses cited Definition 12 / Theorem 2,
+Proposition 1, Lemma 9, Corollary 6, and Lemma 16 of `arXiv:1708.06959v2`, outside Lean):
 - Forward (`facet_imp_symmetric`): any valid non-symmetric class omits a nonzero final
   coordinate among tight codewords, producing a second linearly independent annihilator
   functional and forcing the tight-difference span dimension to be at most `d(p - 1) - 2`.
@@ -674,11 +677,16 @@ theorem isFacetDefiningAt_of_normal_unique
   | cast j => rw [coeff_head]; exact hhead j a
 
 /--
-**Rosnes–Helmling Conjecture 1 (`arXiv:1708.06959v2`, `conj:facetsymmetric`):**
+**Canonical Tight-Span Rank Biconditional for Rosnes–Helmling Conjecture 1
+(`arXiv:1708.06959v2`, `conj:facetsymmetric`):**
 For every odd prime $p \ge 3$, every code length $d \ge 3$, and every valid basic
 building block class $\mathcal{T}^m$ (with maximizer $\sigma$ of $t^m_0$),
-the inequalities of $\Theta^m$ are facet-defining for the embedded all-ones SPC
-codeword polytope $\mathcal{P}_d$ if and only if $\mathcal{T}^m$ is symmetric.
+the canonical inequality satisfies the tight-span rank condition
+`IsFacetDefiningAt p d ... m σ` (dimension $d(p - 1) - 1$) if and only if
+$\mathcal{T}^m$ is symmetric. Transport from this canonical inequality to the full
+inequality family $\Theta^m$ for $\mathcal{P}_d$ relies on cited results of
+`arXiv:1708.06959v2` (Definition 12 / Theorem 2, Proposition 1, Lemma 9, Corollary 6,
+and Lemma 16), which are not formalized in Lean.
 -/
 theorem rosnes_helmling_facet_iff_symmetric
     (p : ℕ) [Fact (Nat.Prime p)] (hp : 3 ≤ p)
