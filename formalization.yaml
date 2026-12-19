@@ -18,12 +18,12 @@ sources:
   - title: "Proof of Rosnes-Helmling Conjecture 1: Facet-Defining Building Block Classes for Prime-Field SPC Codeword Polytopes"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/arxiv-1708-06959-rosnes-helmling-spc-facets"
+    id: "https://doi.org/10.5281/zenodo.25409109"
     type: original-proof
-    location: "https://mathdiscoveries.org/results/arxiv-1708-06959-rosnes-helmling-spc-facets"
+    location: "https://doi.org/10.5281/zenodo.25409109"
     relationship: other
     author_endorsement: participated
-    note: "Archive record for this standalone Lean 4 + Mathlib formalization of the canonical tight-span rank biconditional behind Conjecture 1 of arXiv:1708.06959v2 for all odd primes p >= 3 and lengths d >= 3, with standard axioms only, zero sorry in Solution.lean and the library, and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Archive record for this standalone Lean 4 + Mathlib formalization of the canonical tight-span rank biconditional behind Conjecture 1 of arXiv:1708.06959v2 for all odd primes p >= 3 and lengths d >= 3, with standard axioms only, zero sorry in Solution.lean and the library, and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1708-06959-rosnes-helmling-spc-facets."
   - title: "Adaptive Linear Programming Decoding of Nonbinary Linear Codes Over Prime Fields"
     authors:
       - "Eirik Rosnes"
