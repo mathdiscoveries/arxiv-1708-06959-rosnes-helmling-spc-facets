@@ -1,0 +1,43 @@
+{
+  "title": "Proof of Rosnes-Helmling Conjecture 1 on Facet-Defining Building Block Classes for Prime-Field SPC Codeword Polytopes (p >= 3, d >= 3)",
+  "upload_type": "software",
+  "description": "Standalone Lean 4 (v4.35.0) and Mathlib (v4.35.0) formalization for Conjecture 1 (conj:facetsymmetric) of Eirik Rosnes and Michael Helmling (arXiv:1708.06959v2; published in IEEE Trans. Info. Theory 66(3):1281-1317, 2020, doi:10.1109/TIT.2019.2955504, paywalled PDF not read): for every odd prime p >= 3, every code length d >= 3, and every valid basic building block class T^m over F_p with maximizer sigma of t^m_0, Lean proves that the canonical tight codeword differences span the facet dimension d(p-1) - 1 of the constant-weight embedded all-ones single parity-check codeword polytope P_d if and only if T^m is symmetric (cited results of that paper, not formalized here, carry this criterion to every inequality of the class), together with the p = 11 length-3/length-4 counterexample, the additive-monoid validity and reduced lower-subset correspondences, exact (valid, raw valid-symmetric) class counts for all seven odd primes 3 <= p <= 19, and the all-prime Case B alternating-mask characterization. Proves 6 of 6 compared theorems with zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only, together with a kernel-checked equivalence bridge to the original target definitions. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/arxiv-1708-06959-rosnes-helmling-spc-facets",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "coding theory",
+    "linear programming decoding",
+    "single parity-check codes",
+    "codeword polytope",
+    "facet-defining inequalities",
+    "prime fields"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/arxiv-1708-06959-rosnes-helmling-spc-facets",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1109/TIT.2019.2955504",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/ISIT.2016.7541637",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s10107-012-0536-9",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ]
+}

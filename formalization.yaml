@@ -1,0 +1,122 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Proof of Rosnes-Helmling Conjecture 1 on Facet-Defining Building Block Classes for Prime-Field SPC Codeword Polytopes (p >= 3, d >= 3)"
+  description: "For every odd prime p >= 3, every code length d >= 3, and every valid basic building block class T^m over F_p with maximizer sigma of t^m_{0,j} = [j]_Z + m(j)p (Rosnes and Helmling, arXiv:1708.06959v2), Lean proves that the canonical tight codeword differences span the facet dimension d(p-1) - 1 of the embedded all-ones SPC codeword polytope P_d if and only if T^m is symmetric. Cited results of that paper, not formalized here, carry this criterion to every inequality of the class, which gives Conjecture 1. The 6 compared theorems are this biconditional, the p = 11 length-3 rank-29 / length-4 failure counterexample, the additive-monoid validity criterion, the reduced lower-subset counts, the exact (valid, raw valid-symmetric) class counts for all seven odd primes 3 <= p <= 19, and the all-prime Case B characterization, with zero sorry in the proved solution and library, zero native_decide, and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1708-06959-rosnes-helmling-spc-facets"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["cs.IT", "math.CO", "math.OC"]
+  msc2020: ["94B05", "52B12", "90C57"]
+
+sources:
+  - title: "Proof of Rosnes-Helmling Conjecture 1: Facet-Defining Building Block Classes for Prime-Field SPC Codeword Polytopes"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/arxiv-1708-06959-rosnes-helmling-spc-facets"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/arxiv-1708-06959-rosnes-helmling-spc-facets"
+    relationship: other
+    author_endorsement: participated
+    note: "Archive record for this standalone Lean 4 + Mathlib formalization of the canonical tight-span rank biconditional behind Conjecture 1 of arXiv:1708.06959v2 for all odd primes p >= 3 and lengths d >= 3, with standard axioms only, zero sorry in Solution.lean and the library, and zero native_decide. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Adaptive Linear Programming Decoding of Nonbinary Linear Codes Over Prime Fields"
+    authors:
+      - "Eirik Rosnes"
+      - "Michael Helmling"
+    id: "https://arxiv.org/abs/1708.06959v2"
+    type: paper
+    location: "https://arxiv.org/abs/1708.06959v2"
+    relationship: background
+    author_endorsement: n/a
+    note: "Primary source arXiv:1708.06959v2 (source TeX read directly): Definitions 8-9 and Lemma 6 (t0, tBlock, sigma), Lemma 9 eq. (21) and Corollary 6 eq. (22) (blockSlack), Definition 10 (symmetric class), Definition 12 and Theorem 2 (valid class), Proposition 1 and Lemma 16 (facet dimension d(p-1) - 1), Proposition 4 (equivalence of m = 0 and m' = (0,1,0,1,...,0) explaining Table III unique vs. raw counts), Section VI-A (binary case p = 2), and Conjecture 1 (conj:facetsymmetric), posed as an open conjecture and checked numerically for p <= 19."
+  - title: "Adaptive Linear Programming Decoding of Nonbinary Linear Codes Over Prime Fields"
+    authors:
+      - "Eirik Rosnes"
+      - "Michael Helmling"
+    id: "https://doi.org/10.1109/TIT.2019.2955504"
+    type: paper
+    location: "https://doi.org/10.1109/TIT.2019.2955504"
+    relationship: background
+    author_endorsement: n/a
+    note: "Published journal version in IEEE Transactions on Information Theory 66(3), 1281-1317 (March 2020), Zbl 1446.94204. Bibliographic metadata verified via zbMATH and Crossref; paywalled full text not read; all mathematical references and numbering follow arXiv:1708.06959v2."
+  - title: "Constructing valid convex hull inequalities for single parity-check codes over prime fields"
+    authors:
+      - "Eirik Rosnes"
+      - "Michael Helmling"
+    id: "https://doi.org/10.1109/ISIT.2016.7541637"
+    type: paper
+    location: "https://doi.org/10.1109/ISIT.2016.7541637"
+    relationship: background
+    author_endorsement: n/a
+    note: "Conference precursor of arXiv:1708.06959 by the same authors (IEEE ISIT 2016); per the Google Scholar snippet logged on 2026-12-18 it poses the same facet conjecture for symmetric valid classes and does not prove it. Paywalled full text not read; bibliographic metadata from the logged Scholar search."
+  - title: "All Cyclic Group Facets Inject"
+    authors:
+      - "Matthias Köppe"
+      - "Yuan Zhou"
+    id: "https://arxiv.org/abs/1807.09758"
+    type: paper
+    location: "https://arxiv.org/abs/1807.09758"
+    relationship: background
+    author_endorsement: n/a
+    note: "Related work on facets of the finite cyclic group problem, the integer-programming setting closest to the subadditivity and symmetry conditions used here. Section 1 of arXiv v2 read directly; no result of it is used in the Lean development."
+  - title: "Cyclic group blocking polyhedra"
+    authors:
+      - "Sangho Shim"
+      - "Ellis L. Johnson"
+    id: "https://doi.org/10.1007/s10107-012-0536-9"
+    type: paper
+    location: "https://doi.org/10.1007/s10107-012-0536-9"
+    relationship: background
+    author_endorsement: n/a
+    note: "Mathematical Programming 138(1-2), 273-307 (2013). Related work on cyclic group polyhedra. Bibliographic metadata from Crossref only; paywalled full text not read; no result of it is used in the Lean development."
+
+related_formalizations: []
+
+status:
+  scope: "Proves 6 of 6 compared theorems in standalone pure-kernel Lean 4 (v4.35.0 + Mathlib v4.35.0): the canonical tight-span rank biconditional of Conjecture 1 (conj:facetsymmetric) of Rosnes and Helmling (arXiv:1708.06959v2) for every odd prime p >= 3 and every code length d >= 3 (its transport to every inequality of the class uses Definition 12 / Theorem 2, Proposition 1, Lemma 9, Corollary 6, and Lemma 16 of that paper, cited and outside Lean), the p = 11 length-3 facet-rank-29 / length-4 failure counterexample, the additive-monoid validity correspondence, the reduced lower-subset completion correspondence, the exact (valid, raw valid-symmetric) class counts for all seven odd primes 3 <= p <= 19 directly on IsSigma/IsValidBlockClass/IsSymmetricBlockClass, and the all-prime Case B alternating-mask characterization, plus 37 explicitly listed public theorems and lemmas audited via #print axioms in RosnesHelmlingSpcFacets/Verify.lean (including the definitional equivalence bridge in RosnesHelmlingSpcFacets/TargetBridge.lean). Zero sorry in Solution.lean and the proved library, zero native_decide, and standard axioms only."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems operated by the author"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud VM"
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human maintainer operated the workflow and curated the repository without manually authoring or refereeing proofs; autonomous AI systems handled proof discovery, standalone Lean 4 formalization, and automated statement-fidelity assessment; the Lean 4.35.0 kernel mechanically checked all proofs and axioms (lake build and RosnesHelmlingSpcFacets/Verify.lean). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "The odd-prime hypothesis hp : 3 <= p excludes p = 2, which is already settled in Section VI-A of arXiv:1708.06959v2. Code length d >= 3 is quantified outside the biconditional, matching both implications for every d >= 3. Maximizer uniqueness of sigma is automatic from t0 j == j (mod p). All 6 of 6 compared theorems and all 9 of 9 specification definitions are formalized in Lean 4 with zero external hypotheses (RosnesHelmlingSpcFacets/fidelity.json). The headline Lean theorem concerns the canonical inequality: IsFacetDefiningAt is its tight-span rank condition. Carrying that criterion and all-length validity to every inequality of the class uses Definition 12 / Theorem 2, Proposition 1, Lemma 9, Corollary 6, and Lemma 16 of arXiv:1708.06959v2, which are cited and not formalized. Identifying equivalent inequalities under Proposition 4 of arXiv:1708.06959v2 (mapping raw valid symmetric counts 2, 3, 5, 11, 17, 32, 47 to Table III unique counts 1, 2, 4, 10, 16, 31, 46) remains a separately disclosed cited source bridge."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Mechanically checked in the Lean 4.35.0 kernel via lake build, RosnesHelmlingSpcFacets/Verify.lean (37 explicitly listed public theorems and lemmas, zero sorry in Solution.lean and the proved library, zero native_decide, standard axioms only), and RosnesHelmlingSpcFacets/Sanity.lean (4 hypothesis-satisfiability witnesses and 25 unit tests). Independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. An automated statement-fidelity assessment recorded in RosnesHelmlingSpcFacets/fidelity.json maps the 6 of 6 formal Lean theorem statements and all 9 of 9 specification definitions against their informal mathematical statements, together with hypothesis-satisfiability witness references and all footgun signoffs. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "RosnesHelmlingSpcFacets"
+  theorems:
+    - name: "rosnes_helmling_facet_iff_symmetric"
+      informal: "Rosnes-Helmling Conjecture 1 (arXiv:1708.06959v2, conj:facetsymmetric): for every odd prime p >= 3, every code length d >= 3, and every valid basic building block class T^m with maximizer sigma of t^m_0, the tight codeword differences of the canonical inequality span dimension d(p-1) - 1 if and only if T^m is symmetric. The transport from this canonical rank criterion to every inequality of the class uses Definition 12 / Theorem 2, Proposition 1, Lemma 9, Corollary 6, and Lemma 16 of the source paper, cited and outside Lean."
+    - name: "p11_length3_facet_not_symmetric"
+      informal: "Length-3 vs. all-length validity counterexample at p = 11: the non-symmetric mask m(j) = (j = 3 or j = 4) with maximizer sigma = 4 has m(0) = false, satisfies nonpositive slack across all 121 length-3 SPC codewords, and attains facet dimension 29 = 3(11 - 1) - 1 at d = 3, yet fails all-length validity at d = 4 on (10, 10, 10, 3) with slack 11."
+    - name: "isValidBlockClass_iff_not_mem_closure"
+      informal: "Additive-monoid validity correspondence: for p >= 3, m(0) = false, and maximizer sigma, the zero mask (m(sigma) = false) is valid and symmetric, while a nonzero mask (m(sigma) = true) is valid iff sigma.val is not in the additive submonoid of N generated by {sigma.val - i | 1 <= i < sigma.val, m(i) = true}."
+    - name: "reduced_lower_subset_counts"
+      informal: "Reduced lower-subset count correspondence: for p >= 3, 1 <= s < p, h = (s - 1)/2, and B subset [1, h], establishes the reduced admissibility criterion and the completion counts: if s is in the additive submonoid M generated by B, both counts are 0; if s is not in M, there are exactly 2^n valid completions for the n indices of [1, h] outside M, and exactly one valid symmetric completion if s is odd and |B| + n = h (otherwise 0)."
+    - name: "valid_and_symmetric_counts_le_19"
+      informal: "Exact (valid, raw valid symmetric) basic building block class counts directly on IsSigma, IsValidBlockClass, and IsSymmetricBlockClass (zero mask included) for all seven odd primes 3 <= p <= 19: (3, 2), (7, 3), (17, 5), (109, 11), (261, 17), (1621, 32), and (4085, 47)."
+    - name: "caseB_iff_alternating_mask"
+      informal: "All-prime Case B characterization: for every odd prime p >= 3, Case B of the opposite-weight dichotomy holds iff m is the alternating mask m'(j) = (j.val mod 2 = 1) and sigma = -2, with peak 2p - 2, step identity t0(x - 2) = t0(x) - 2 for x != 0, IsSigma, and IsValidBlockClass."

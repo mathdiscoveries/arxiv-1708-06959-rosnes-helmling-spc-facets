@@ -1,0 +1,1488 @@
+{
+  "status": "PASS",
+  "verify_file": "RosnesHelmlingSpcFacets/Verify.lean",
+  "print_axioms_statements": 37,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 108,
+      "kind": "nat_truncating_sub",
+      "declaration": "RosnesHelmlingSpcFacets.IsFacetDefiningAt",
+      "snippet": "Module.finrank ℝ (Submodule.span ℝ (tightDiffSet p d hd m σ)) = d * (p - 1) - 1",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 72,
+      "kind": "nat_truncating_sub",
+      "declaration": "RosnesHelmlingSpcFacets.blockSlack",
+      "snippet": "(∑ i : Fin (d - 1), tBlock p m σ (c ⟨i.1, Nat.lt_of_lt_of_le i.2 (Nat.sub_le d 1)⟩)) +",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 283,
+      "kind": "nat_truncating_sub",
+      "declaration": "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask",
+      "snippet": "t0 p m σ = 2 * (p : ℤ) - 2 ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 92,
+      "kind": "nat_truncating_sub",
+      "declaration": "RosnesHelmlingSpcFacets.cwDiff",
+      "snippet": "fun ⟨i, a⟩ => (if c i = a then (1 : ℝ) else 0) - (if (0 : ZMod p) = a then (1 : ℝ) else 0)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 175,
+      "kind": "nat_truncating_sub",
+      "declaration": "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure",
+      "snippet": "{ a : ℕ | ∃ i : ℕ, 1 ≤ i ∧ i < σ.val ∧ m (i : ZMod p) = true ∧ a = σ.val - i }))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 195,
+      "kind": "division_operator",
+      "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+      "snippet": "(B : Finset ℕ) (hB : ∀ b ∈ B, 1 ≤ b ∧ b ≤ (s - 1) / 2) :",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 205,
+      "kind": "junk_value_api",
+      "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+      "api": "Nat.card",
+      "snippet": "Nat.card { m : ZMod p → Bool //",
+      "details": [
+        "Nat.card"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 195,
+      "kind": "nat_truncating_sub",
+      "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+      "snippet": "(B : Finset ℕ) (hB : ∀ b ∈ B, 1 ≤ b ∧ b ≤ (s - 1) / 2) :",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 60,
+      "kind": "nat_truncating_sub",
+      "declaration": "RosnesHelmlingSpcFacets.tBlock",
+      "snippet": "t0 p m (j + k) - t0 p m k",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 244,
+      "kind": "junk_value_api",
+      "declaration": "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19",
+      "api": "Nat.card",
+      "snippet": "(Nat.card { m : ZMod 3 → Bool // ∃ σ, IsSigma 3 m σ ∧ IsValidBlockClass 3 m σ } = 3 ∧",
+      "details": [
+        "Nat.card"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 6,
+    "exact_lean_claims": 6,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 6,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "RosnesHelmlingSpcFacets",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "RosnesHelmlingSpcFacets/Sanity.lean",
+  "source_files": 10,
+  "sources_sha256": "1013c712fca7c960a7db337c40bf459659d403caae1a27807c88875fe5dbdaf7",
+  "per_file_sha256": {
+    "RosnesHelmlingSpcFacets.lean": "3602667a31385e84038002344634312f578a168c10515f034b665ef435a35829",
+    "RosnesHelmlingSpcFacets/Assembly.lean": "090e67246480877678d4c6d5cd8c7e8032b5cff380b5dbea73a9a994e6509660",
+    "RosnesHelmlingSpcFacets/Basic.lean": "210fc0e8b2f31afaa8b0466d05ad84750e8151b6e9c11eab80124243bd0cf770",
+    "RosnesHelmlingSpcFacets/CaseB.lean": "4977ee0e82acb0db564ee7ecdaacc63cced079ade83070a167d28840300fc93e",
+    "RosnesHelmlingSpcFacets/Census.lean": "62a2e06735f12fbb9878c1695f4d303e3d996cf9d171eb7dbdf845845b4736c9",
+    "RosnesHelmlingSpcFacets/Defs.lean": "afd55c903cf5fda9f5f540b111acf00042771d005cb810022bfbac56d165ac53",
+    "RosnesHelmlingSpcFacets/Sanity.lean": "4c655d1ee1ee71b636f50ad0b00d711c2e431dfd457fe219d646434bb8ff9b46",
+    "RosnesHelmlingSpcFacets/TargetBridge.lean": "985b7c50cf97ad7acb300cae5477865924968408df95a3e5931c3198621bc542",
+    "RosnesHelmlingSpcFacets/Verify.lean": "8b942f00cf7433d05c2fbc12856d1ea9dac36305d699e8c59225b04063e0bc05",
+    "RosnesHelmlingSpcFacets/WitnessP11.lean": "7d029819c628e12c3cf54f1fd36bbc909de67404821156c37a95eb6a6d2d9f7b"
+  },
+  "inputs_sha256": {
+    "RosnesHelmlingSpcFacets/Verify.lean": "8b942f00cf7433d05c2fbc12856d1ea9dac36305d699e8c59225b04063e0bc05",
+    "RosnesHelmlingSpcFacets.lean": "3602667a31385e84038002344634312f578a168c10515f034b665ef435a35829",
+    "RosnesHelmlingSpcFacets/Assembly.lean": "090e67246480877678d4c6d5cd8c7e8032b5cff380b5dbea73a9a994e6509660",
+    "RosnesHelmlingSpcFacets/Basic.lean": "210fc0e8b2f31afaa8b0466d05ad84750e8151b6e9c11eab80124243bd0cf770",
+    "RosnesHelmlingSpcFacets/CaseB.lean": "4977ee0e82acb0db564ee7ecdaacc63cced079ade83070a167d28840300fc93e",
+    "RosnesHelmlingSpcFacets/Census.lean": "62a2e06735f12fbb9878c1695f4d303e3d996cf9d171eb7dbdf845845b4736c9",
+    "RosnesHelmlingSpcFacets/Defs.lean": "afd55c903cf5fda9f5f540b111acf00042771d005cb810022bfbac56d165ac53",
+    "RosnesHelmlingSpcFacets/TargetBridge.lean": "985b7c50cf97ad7acb300cae5477865924968408df95a3e5931c3198621bc542",
+    "RosnesHelmlingSpcFacets/WitnessP11.lean": "7d029819c628e12c3cf54f1fd36bbc909de67404821156c37a95eb6a6d2d9f7b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "cc00d07aad1c5e482146b511b6727c590055923015d675305fa4303f9142e5ec"
+  },
+  "per_file_code_signatures": {
+    "RosnesHelmlingSpcFacets.lean": {
+      "code_sha256": "f4018ece6b714d1d4df01134990c01ef2ecfb5d03047771ef5edfdd5777c5aaf",
+      "code_lines": 8,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Assembly.lean": {
+      "code_sha256": "cb0d4cb66d0ee6b38f4e2b54574158d07b47b9aa05715416dbd030bf259a8ef4",
+      "code_lines": 624,
+      "doc_slots": [
+        [
+          22,
+          false,
+          "mod_doc"
+        ],
+        [
+          544,
+          false,
+          "decl_doc"
+        ],
+        [
+          555,
+          false,
+          "decl_doc"
+        ],
+        [
+          568,
+          false,
+          "decl_doc"
+        ],
+        [
+          578,
+          false,
+          "decl_doc"
+        ],
+        [
+          586,
+          false,
+          "decl_doc"
+        ],
+        [
+          607,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Basic.lean": {
+      "code_sha256": "c4e2fc0e948f1494a9a77e27fec5296d0ad52d1e92074ab62a9106fe921b3d9a",
+      "code_lines": 235,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/CaseB.lean": {
+      "code_sha256": "92cf3a9903d8fd81f1fc8a366f9ba0342ffa5b60d30ff0036e43a9bbc702f356",
+      "code_lines": 268,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Census.lean": {
+      "code_sha256": "826c94470c63ba7e4dca05f8714867899eaaa1018e75be964819c41e0c625043",
+      "code_lines": 1441,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          630,
+          false,
+          "decl_doc"
+        ],
+        [
+          949,
+          false,
+          "mod_doc"
+        ],
+        [
+          1400,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Defs.lean": {
+      "code_sha256": "910fb2b0c0200f44c1a4028eed1d93e6bf17cdd7c2f7479268e0ee86dda72ca4",
+      "code_lines": 38,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Sanity.lean": {
+      "code_sha256": "014fe9030f6237e9ec40803c58491682da13a3349d25a9c41902b72be45fd07d",
+      "code_lines": 190,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/TargetBridge.lean": {
+      "code_sha256": "7e97fc2ce3d529d1854cf8bb5f9c2f1022907e4dc1f1957acda801d4f5c7f2d5",
+      "code_lines": 87,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Verify.lean": {
+      "code_sha256": "7d1249800168c404f51ae1414b73b61f6faa56f748c073d247b76d68574d17f2",
+      "code_lines": 39,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/WitnessP11.lean": {
+      "code_sha256": "52c25a30acbd0b326095713034b595dc1f3f5dd32429f85b1a09cc92caaf27b5",
+      "code_lines": 313,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "cc00d07aad1c5e482146b511b6727c590055923015d675305fa4303f9142e5ec",
+    "lakefile.toml": "33f604cce370d0a7b17cb57d031edcf9f4dd47b8e3cd8d6610a43cab48a09fc5"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "RosnesHelmlingSpcFacets.Sanity.tBlock_p3_zero_two_one_ne_zero",
+      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4_ne_zero",
+      "RosnesHelmlingSpcFacets.Sanity.cwDiff_p3_nonzero_entry",
+      "RosnesHelmlingSpcFacets.Sanity.isSigma_p3_zero",
+      "RosnesHelmlingSpcFacets.Sanity.t0_p3_zero_two",
+      "RosnesHelmlingSpcFacets.Sanity.cwDiff_p3_zero_origin",
+      "RosnesHelmlingSpcFacets.Sanity.isValidBlockClass_p3_zero",
+      "RosnesHelmlingSpcFacets.Sanity.isSymmetricBlockClass_p3_zero",
+      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4",
+      "RosnesHelmlingSpcFacets.Sanity.not_isFacetDefiningAt_p3_d3_single",
+      "RosnesHelmlingSpcFacets.Sanity.isSigma_p11_witness",
+      "RosnesHelmlingSpcFacets.Sanity.not_isSymmetricBlockClass_p11_witness",
+      "RosnesHelmlingSpcFacets.Sanity.const_two_not_mem_tightDiffSet_p3_d3",
+      "RosnesHelmlingSpcFacets.Sanity.isFacetDefiningAt_p3_d3_zero",
+      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d3_tight",
+      "RosnesHelmlingSpcFacets.Sanity.not_isSigma_p3_zero_at_0",
+      "RosnesHelmlingSpcFacets.Sanity.isFacetDefiningAt_p11_witness_d3",
+      "RosnesHelmlingSpcFacets.Sanity.t0_p3_zero_two_ne_zero",
+      "RosnesHelmlingSpcFacets.Sanity.witness_rosnes_helmling_facet_iff_symmetric",
+      "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3",
+      "RosnesHelmlingSpcFacets.Sanity.isValidBlockClass_p3_single",
+      "RosnesHelmlingSpcFacets.Sanity.tBlock_p3_zero_two_one",
+      "RosnesHelmlingSpcFacets.Sanity.witness_reduced_lower_subset_counts",
+      "RosnesHelmlingSpcFacets.Sanity.witness_isValidBlockClass_iff_not_mem_closure",
+      "RosnesHelmlingSpcFacets.Sanity.not_isSymmetricBlockClass_p3_single",
+      "RosnesHelmlingSpcFacets.Sanity.not_isValidBlockClass_p11_witness",
+      "RosnesHelmlingSpcFacets.Sanity.isSigma_p3_single",
+      "RosnesHelmlingSpcFacets.Sanity.witness_caseB_iff_alternating_mask",
+      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d3_ne_zero"
+    ],
+    "nonvacuous_witnesses": 4,
+    "positive_tests": 14,
+    "negative_tests": 11,
+    "errors": []
+  },
+  "declarations_verified": 37,
+  "axioms_stdout_sha256": "cc3371ddcc51c6ed4e4aa3b92cf61babc4214c025f32d5ce0dd041cdd2dee758",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "RosnesHelmlingSpcFacets.t0_zero": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool), Eq (m 0) Bool.false → Eq (RosnesHelmlingSpcFacets.t0 p m 0) 0",
+      "RosnesHelmlingSpcFacets.t0_nonneg": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool) (j : ZMod p), Int.instLEInt.le 0 (RosnesHelmlingSpcFacets.t0 p m j)",
+      "RosnesHelmlingSpcFacets.t0_pos_of_ne_zero": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool) {j : ZMod p},   Ne j 0 → Int.instLTInt.lt 0 (RosnesHelmlingSpcFacets.t0 p m j)",
+      "RosnesHelmlingSpcFacets.tBlock_zero_eq": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool),   Eq (m 0) Bool.false → ∀ (j : ZMod p), Eq (RosnesHelmlingSpcFacets.tBlock p m 0 j) (RosnesHelmlingSpcFacets.t0 p m j)",
+      "RosnesHelmlingSpcFacets.tBlock_self_zero": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool) (k : ZMod p), Eq (RosnesHelmlingSpcFacets.tBlock p m k 0) 0",
+      "RosnesHelmlingSpcFacets.t0_add_t0_sub_le_of_valid": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool) (σ : ZMod p),   RosnesHelmlingSpcFacets.IsValidBlockClass p m σ →     ∀ (a : ZMod p),       Int.instLEInt.le         (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m a) (RosnesHelmlingSpcFacets.t0 p m (instHSub.hSub σ a)))         (RosnesHelmlingSpcFacets.t0 p m σ)",
+      "RosnesHelmlingSpcFacets.exists_strict_sym_gap_of_not_sym": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool) (σ : ZMod p),   RosnesHelmlingSpcFacets.IsValidBlockClass p m σ →     Not (RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ) →       Exists fun a =>         And (Ne a 0)           (And (Ne (instHSub.hSub σ a) 0)             (Int.instLTInt.lt               (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m a) (RosnesHelmlingSpcFacets.t0 p m (instHSub.hSub σ a)))               (RosnesHelmlingSpcFacets.t0 p m σ)))",
+      "RosnesHelmlingSpcFacets.fin_sum_prefix_last": "∀ {M : Type u_1} [inst : AddCommMonoid M] (n : Nat) (hn : instLENat.le 1 n) (g : Fin n → M),   Eq (instHAdd.hAdd (Finset.univ.sum fun i => g ⟨i.val, ⋯⟩) (g ⟨instHSub.hSub n 1, ⋯⟩)) (Finset.univ.sum fun i => g i)",
+      "RosnesHelmlingSpcFacets.exists_missing_last_coord_of_not_sym": "∀ (p : Nat) [inst : NeZero p] (d : Nat) (hd : instLENat.le 3 d) (m : ZMod p → Bool) (σ : ZMod p),   RosnesHelmlingSpcFacets.IsValidBlockClass p m σ →     Not (RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ) →       Exists fun z =>         And (Ne z 0)           (∀ (c : Fin d → ZMod p),             Eq (Finset.univ.sum fun i => c i) 0 →               Eq (RosnesHelmlingSpcFacets.blockSlack p d ⋯ m σ c) 0 → Ne (c ⟨instHSub.hSub d 1, ⋯⟩) z)",
+      "RosnesHelmlingSpcFacets.additive_unique_of_m_false": "∀ (p : Nat) [inst : NeZero p],   instLENat.le 3 p →     ∀ (m : ZMod p → Bool),       (∀ (j : ZMod p), Eq (m j) Bool.false) →         ∀ (v : ZMod p → Real),           Eq (v 0) 0 →             (∀ (a b : ZMod p),                 Eq (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m a) (RosnesHelmlingSpcFacets.t0 p m b))                     (RosnesHelmlingSpcFacets.t0 p m (instHAdd.hAdd a b)) →                   Eq (instHAdd.hAdd (v a) (v b)) (v (instHAdd.hAdd a b))) →               Exists fun γ => ∀ (x : ZMod p), Eq (v x) (instHMul.hMul γ (RosnesHelmlingSpcFacets.t0 p m x).cast)",
+      "RosnesHelmlingSpcFacets.valid_of_reflection_subadditive": "∀ {p : Nat} [inst : NeZero p] {m : ZMod p → Bool} {σ : ZMod p},   Eq (m 0) Bool.false →     (∀ (x : ZMod p),         Eq (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m x) (RosnesHelmlingSpcFacets.t0 p m (instHSub.hSub σ x)))           (RosnesHelmlingSpcFacets.t0 p m σ)) →       (∀ (x y : ZMod p),           Int.instLEInt.le (RosnesHelmlingSpcFacets.t0 p m (instHAdd.hAdd x y))             (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m x) (RosnesHelmlingSpcFacets.t0 p m y))) →         RosnesHelmlingSpcFacets.IsValidBlockClass p m σ",
+      "RosnesHelmlingSpcFacets.subadditive_iff_peak_triples": "∀ {p : Nat} [inst : NeZero p] {m : ZMod p → Bool} {σ : ZMod p},   (∀ (x : ZMod p),       Eq (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m x) (RosnesHelmlingSpcFacets.t0 p m (instHSub.hSub σ x)))         (RosnesHelmlingSpcFacets.t0 p m σ)) →     Iff       (∀ (x y : ZMod p),         Int.instLEInt.le (RosnesHelmlingSpcFacets.t0 p m (instHAdd.hAdd x y))           (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m x) (RosnesHelmlingSpcFacets.t0 p m y)))       (∀ (x y z : ZMod p),         Eq (instHAdd.hAdd (instHAdd.hAdd x y) z) σ →           Int.instLEInt.le (RosnesHelmlingSpcFacets.t0 p m σ)             (instHAdd.hAdd (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m x) (RosnesHelmlingSpcFacets.t0 p m y))               (RosnesHelmlingSpcFacets.t0 p m z)))",
+      "RosnesHelmlingSpcFacets.facet_imp_symmetric": "∀ (p : Nat) [inst : Fact (Nat.Prime p)],   instLENat.le 3 p →     ∀ (d : Nat) (hd : instLENat.le 3 d) (m : ZMod p → Bool) (σ : ZMod p),       RosnesHelmlingSpcFacets.IsSigma p m σ →         RosnesHelmlingSpcFacets.IsValidBlockClass p m σ →           RosnesHelmlingSpcFacets.IsFacetDefiningAt p d ⋯ m σ → RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ",
+      "RosnesHelmlingSpcFacets.symmetric_facet_of_additive_unique": "∀ (p : Nat) [inst : Fact (Nat.Prime p)],   instLENat.le 3 p →     ∀ (d : Nat) (hd : instLENat.le 3 d) (m : ZMod p → Bool) (σ : ZMod p),       RosnesHelmlingSpcFacets.IsSigma p m σ →         RosnesHelmlingSpcFacets.IsValidBlockClass p m σ →           RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ →             (∀ (v : ZMod p → Real),                 RosnesHelmlingSpcFacets.IsTightPairAdditive p m v →                   Exists fun γ => ∀ (x : ZMod p), Eq (v x) (instHMul.hMul γ (RosnesHelmlingSpcFacets.t0 p m x).cast)) →               RosnesHelmlingSpcFacets.IsFacetDefiningAt p d ⋯ m σ",
+      "RosnesHelmlingSpcFacets.cyclic_weights": "∀ (p : Nat) [inst : Fact (Nat.Prime p)],   instLENat.le 3 p →     ∀ (m : ZMod p → Bool) (σ : ZMod p),       RosnesHelmlingSpcFacets.IsValidBlockClass p m σ →         RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ →           And             (∀ (a b : ZMod p),               Int.instLEInt.le (RosnesHelmlingSpcFacets.t0 p m (instHAdd.hAdd a b))                 (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m a) (RosnesHelmlingSpcFacets.t0 p m b)))             (Exists fun a =>               And (Ne a 0)                 (∀ (x : ZMod p),                   Or                     (Eq (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m x) (RosnesHelmlingSpcFacets.t0 p m a))                       (RosnesHelmlingSpcFacets.t0 p m (instHAdd.hAdd x a)))                     (Eq                       (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m (instHAdd.hAdd x a))                         (RosnesHelmlingSpcFacets.t0 p m (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a)))                       (RosnesHelmlingSpcFacets.t0 p m x))))",
+      "RosnesHelmlingSpcFacets.cycle_rigidity": "∀ (p : Nat) [inst : Fact (Nat.Prime p)] (m : ZMod p → Bool),   Eq (m 0) Bool.false →     ∀ (a : ZMod p),       Ne a 0 →         (∀ (x : ZMod p),             Or               (Eq (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m x) (RosnesHelmlingSpcFacets.t0 p m a))                 (RosnesHelmlingSpcFacets.t0 p m (instHAdd.hAdd x a)))               (Eq                 (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m (instHAdd.hAdd x a))                   (RosnesHelmlingSpcFacets.t0 p m (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a)))                 (RosnesHelmlingSpcFacets.t0 p m x))) →           ∀ (v : ZMod p → Real),             RosnesHelmlingSpcFacets.IsTightPairAdditive p m v →               Exists fun γ => ∀ (x : ZMod p), Eq (v x) (instHMul.hMul γ (RosnesHelmlingSpcFacets.t0 p m x).cast)",
+      "RosnesHelmlingSpcFacets.isFacetDefiningAt_of_normal_unique": "∀ {p n : Nat} [inst : Fact (Nat.Prime p)],   instLENat.le 3 p →     ∀ (hn : instLENat.le 2 n) {m : ZMod p → Bool} {σ : ZMod p},       Eq (m 0) Bool.false →         RosnesHelmlingSpcFacets.IsSigma p m σ →           (∀ (w : Prod (Fin (instHAdd.hAdd n 1)) (ZMod p) → Real),               (∀ (c : Fin (instHAdd.hAdd n 1) → ZMod p),                   Eq (Finset.univ.sum fun i => c i) 0 →                     Eq (RosnesHelmlingSpcFacets.blockSlack p (instHAdd.hAdd n 1) ⋯ m σ c) 0 →                       Eq                         (Finset.univ.sum fun i => instHSub.hSub (w { fst := i, snd := c i }) (w { fst := i, snd := 0 }))                         0) →                 Exists fun r =>                   And                     (∀ (i : Fin n) (a : ZMod p),                       Eq (instHSub.hSub (w { fst := i.castSucc, snd := a }) (w { fst := i.castSucc, snd := 0 }))                         (instHMul.hMul r (RosnesHelmlingSpcFacets.tBlock p m σ a).cast))                     (∀ (a : ZMod p),                       Eq (instHSub.hSub (w { fst := Fin.last n, snd := a }) (w { fst := Fin.last n, snd := 0 }))                         (instHMul.hMul r (RosnesHelmlingSpcFacets.t0 p m a).cast))) →             RosnesHelmlingSpcFacets.IsFacetDefiningAt p (instHAdd.hAdd n 1) ⋯ m σ",
+      "RosnesHelmlingSpcFacets.rosnes_helmling_facet_iff_symmetric": "∀ (p : Nat) [inst : Fact (Nat.Prime p)],   instLENat.le 3 p →     ∀ (d : Nat) (hd : instLENat.le 3 d) (m : ZMod p → Bool) (σ : ZMod p),       RosnesHelmlingSpcFacets.IsSigma p m σ →         RosnesHelmlingSpcFacets.IsValidBlockClass p m σ →           Iff (RosnesHelmlingSpcFacets.IsFacetDefiningAt p d ⋯ m σ)             (RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ)",
+      "RosnesHelmlingSpcFacets.p11_d3_valid": "∀ (c : Fin 3 → ZMod 11),   Eq (Finset.univ.sum fun i => c i) 0 →     Int.instLEInt.le (RosnesHelmlingSpcFacets.blockSlack 11 3 ⋯ RosnesHelmlingSpcFacets.m11Mask 4 c) 0",
+      "RosnesHelmlingSpcFacets.p11_d3_facet": "RosnesHelmlingSpcFacets.IsFacetDefiningAt 11 3 ⋯ RosnesHelmlingSpcFacets.m11Mask 4",
+      "RosnesHelmlingSpcFacets.p11_d4_violation": "And (Not (RosnesHelmlingSpcFacets.IsValidBlockClass 11 RosnesHelmlingSpcFacets.m11Mask 4))   (Exists fun c =>     And (Eq (c 0) 10)       (And (Eq (c 1) 10)         (And (Eq (c 2) 10)           (And (Eq (c 3) 3)             (And (Eq (Finset.univ.sum fun i => c i) 0)               (Eq (RosnesHelmlingSpcFacets.blockSlack 11 4 ⋯ RosnesHelmlingSpcFacets.m11Mask 4 c) 11))))))",
+      "RosnesHelmlingSpcFacets.p11_length3_facet_not_symmetric": "Exists fun m =>   Exists fun σ =>     And (∀ (j : ZMod 11), Eq (m j) (instDecidableOr.decide (Or (Eq j 3) (Eq j 4))))       (And (Eq σ 4)         (And (Eq (m 0) Bool.false)           (And (RosnesHelmlingSpcFacets.IsSigma 11 m σ)             (And (Not (RosnesHelmlingSpcFacets.IsSymmetricBlockClass 11 m σ))               (And                 (∀ (c : Fin 3 → ZMod 11),                   Eq (Finset.univ.sum fun i => c i) 0 →                     Int.instLEInt.le (RosnesHelmlingSpcFacets.blockSlack 11 3 ⋯ m σ c) 0)                 (And (RosnesHelmlingSpcFacets.IsFacetDefiningAt 11 3 ⋯ m σ)                   (And (Not (RosnesHelmlingSpcFacets.IsValidBlockClass 11 m σ))                     (Exists fun c =>                       And (Eq (c 0) 10)                         (And (Eq (c 1) 10)                           (And (Eq (c 2) 10)                             (And (Eq (c 3) 3)                               (And (Eq (Finset.univ.sum fun i => c i) 0)                                 (Eq (RosnesHelmlingSpcFacets.blockSlack 11 4 ⋯ m σ c) 11)))))))))))))",
+      "RosnesHelmlingSpcFacets.OriginalTarget.t0_eq": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool) (j : ZMod p),   Eq (RosnesHelmlingSpcFacets.OriginalTarget.t0 p m j) (RosnesHelmlingSpcFacets.t0 p m j)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.tBlock_eq": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool) (k j : ZMod p),   Eq (RosnesHelmlingSpcFacets.OriginalTarget.tBlock p m k j) (RosnesHelmlingSpcFacets.tBlock p m k j)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.isSigma_iff": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool) (σ : ZMod p),   Iff (RosnesHelmlingSpcFacets.OriginalTarget.IsSigma p m σ) (RosnesHelmlingSpcFacets.IsSigma p m σ)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.blockSlack_eq": "∀ (p d : Nat) [inst : NeZero p] (hd : instLENat.le 1 d) (m : ZMod p → Bool) (σ : ZMod p) (c : Fin d → ZMod p),   Eq (RosnesHelmlingSpcFacets.OriginalTarget.blockSlack p d hd m σ c) (RosnesHelmlingSpcFacets.blockSlack p d hd m σ c)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.isValidBlockClass_iff": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool) (σ : ZMod p),   Iff (RosnesHelmlingSpcFacets.OriginalTarget.IsValidBlockClass p m σ) (RosnesHelmlingSpcFacets.IsValidBlockClass p m σ)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.isSymmetricBlockClass_iff": "∀ (p : Nat) [inst : NeZero p] (m : ZMod p → Bool) (σ : ZMod p),   Iff (RosnesHelmlingSpcFacets.OriginalTarget.IsSymmetricBlockClass p m σ)     (RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.cwDiff_eq": "∀ (p d : Nat) [inst : NeZero p] (c : Fin d → ZMod p),   Eq (RosnesHelmlingSpcFacets.OriginalTarget.cwDiff p d c) (RosnesHelmlingSpcFacets.cwDiff p d c)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.tightDiffSet_eq": "∀ (p d : Nat) [inst : NeZero p] (hd : instLENat.le 1 d) (m : ZMod p → Bool) (σ : ZMod p),   Eq (RosnesHelmlingSpcFacets.OriginalTarget.tightDiffSet p d hd m σ) (RosnesHelmlingSpcFacets.tightDiffSet p d hd m σ)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.isFacetDefiningAt_iff": "∀ (p d : Nat) [inst : NeZero p] (hd : instLENat.le 1 d) (m : ZMod p → Bool) (σ : ZMod p),   Iff (RosnesHelmlingSpcFacets.OriginalTarget.IsFacetDefiningAt p d hd m σ)     (RosnesHelmlingSpcFacets.IsFacetDefiningAt p d hd m σ)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.standalone_iff_original_target": "Iff   (∀ (p : Nat) [inst : Fact (Nat.Prime p)],     instLENat.le 3 p →       ∀ (d : Nat) (hd : instLENat.le 3 d) (m : ZMod p → Bool) (σ : ZMod p),         RosnesHelmlingSpcFacets.IsSigma p m σ →           RosnesHelmlingSpcFacets.IsValidBlockClass p m σ →             Iff (RosnesHelmlingSpcFacets.IsFacetDefiningAt p d ⋯ m σ)               (RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ))   (∀ (p : Nat) [inst : Fact (Nat.Prime p)],     instLENat.le 3 p →       ∀ (d : Nat) (hd : instLENat.le 3 d) (m : ZMod p → Bool) (σ : ZMod p),         RosnesHelmlingSpcFacets.OriginalTarget.IsSigma p m σ →           RosnesHelmlingSpcFacets.OriginalTarget.IsValidBlockClass p m σ →             Iff (RosnesHelmlingSpcFacets.OriginalTarget.IsFacetDefiningAt p d ⋯ m σ)               (RosnesHelmlingSpcFacets.OriginalTarget.IsSymmetricBlockClass p m σ))",
+      "RosnesHelmlingSpcFacets.OriginalTarget.original_target_proved": "∀ (p : Nat) [inst : Fact (Nat.Prime p)],   instLENat.le 3 p →     ∀ (d : Nat) (hd : instLENat.le 3 d) (m : ZMod p → Bool) (σ : ZMod p),       RosnesHelmlingSpcFacets.OriginalTarget.IsSigma p m σ →         RosnesHelmlingSpcFacets.OriginalTarget.IsValidBlockClass p m σ →           Iff (RosnesHelmlingSpcFacets.OriginalTarget.IsFacetDefiningAt p d ⋯ m σ)             (RosnesHelmlingSpcFacets.OriginalTarget.IsSymmetricBlockClass p m σ)",
+      "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure": "∀ (p : Nat) [inst : NeZero p],   instLENat.le 3 p →     ∀ (m : ZMod p → Bool) (σ : ZMod p),       Eq (m 0) Bool.false →         RosnesHelmlingSpcFacets.IsSigma p m σ →           And             (Eq (m σ) Bool.false →               And (RosnesHelmlingSpcFacets.IsValidBlockClass p m σ)                 (RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ))             (Eq (m σ) Bool.true →               Iff (RosnesHelmlingSpcFacets.IsValidBlockClass p m σ)                 (Not                   (SetLike.instMembership.mem                     (AddSubmonoid.closure                       (Set.ofPred fun a =>                         Exists fun i =>                           And (instLENat.le 1 i)                             (And (instLTNat.lt i σ.val)                               (And (Eq (m i.cast) Bool.true) (Eq a (instHSub.hSub σ.val i))))))                     σ.val)))",
+      "RosnesHelmlingSpcFacets.reduced_lower_subset_counts": "∀ (p : Nat) [inst : NeZero p],   instLENat.le 3 p →     ∀ (s : Nat),       instLENat.le 1 s →         instLTNat.lt s p →           ∀ (B : Finset Nat),             (∀ (b : Nat),                 SetLike.instMembership.mem B b →                   And (instLENat.le 1 b) (instLENat.le b (instHDiv.hDiv (instHSub.hSub s 1) 2))) →               And                 (∀ (m : ZMod p → Bool),                   Eq (m 0) Bool.false →                     RosnesHelmlingSpcFacets.IsSigma p m s.cast →                       Eq (m s.cast) Bool.true →                         (∀ (j : Nat),                             instLENat.le 1 j →                               instLENat.le j (instHDiv.hDiv (instHSub.hSub s 1) 2) →                                 Iff (Eq (m (instHSub.hSub s j).cast) Bool.true) (SetLike.instMembership.mem B j)) →                           Iff (RosnesHelmlingSpcFacets.IsValidBlockClass p m s.cast)                             (And (Not (SetLike.instMembership.mem (AddSubmonoid.closure (Finset.instSetLike.coe B)) s))                               (And (Eq (instHMod.hMod s 2) 0 → Eq (m (instHDiv.hDiv s 2).cast) Bool.false)                                 (∀ (j : Nat),                                   instLENat.le 1 j →                                     instLENat.le j (instHDiv.hDiv (instHSub.hSub s 1) 2) →                                       Eq (m j.cast) Bool.true →                                         Not                                           (SetLike.instMembership.mem (AddSubmonoid.closure (Finset.instSetLike.coe B))                                             j)))))                 (And                   (SetLike.instMembership.mem (AddSubmonoid.closure (Finset.instSetLike.coe B)) s →                     And                       (Eq                         (Nat.card                           (Subtype fun m =>                             And (Eq (m 0) Bool.false)                               (And (RosnesHelmlingSpcFacets.IsSigma p m s.cast)                                 (And (Eq (m s.cast) Bool.true)                                   (And                                     (∀ (j : Nat),                                       instLENat.le 1 j →                                         instLENat.le j (instHDiv.hDiv (instHSub.hSub s 1) 2) →                                           Iff (Eq (m (instHSub.hSub s j).cast) Bool.true)                                             (SetLike.instMembership.mem B j))                                     (RosnesHelmlingSpcFacets.IsValidBlockClass p m s.cast))))))                         0)                       (Eq                         (Nat.card                           (Subtype fun m =>                             And (Eq (m 0) Bool.false)                               (And (RosnesHelmlingSpcFacets.IsSigma p m s.cast)                                 (And (Eq (m s.cast) Bool.true)                                   (And                                     (∀ (j : Nat),                                       instLENat.le 1 j →                                         instLENat.le j (instHDiv.hDiv (instHSub.hSub s 1) 2) →                                           Iff (Eq (m (instHSub.hSub s j).cast) Bool.true)                                             (SetLike.instMembership.mem B j))                                     (And (RosnesHelmlingSpcFacets.IsValidBlockClass p m s.cast)                                       (RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m s.cast)))))))                         0))                   (Not (SetLike.instMembership.mem (AddSubmonoid.closure (Finset.instSetLike.coe B)) s) →                     And                       (Eq                         (Nat.card                           (Subtype fun m =>                             And (Eq (m 0) Bool.false)                               (And (RosnesHelmlingSpcFacets.IsSigma p m s.cast)                                 (And (Eq (m s.cast) Bool.true)                                   (And                                     (∀ (j : Nat),                                       instLENat.le 1 j →                                         instLENat.le j (instHDiv.hDiv (instHSub.hSub s 1) 2) →                                           Iff (Eq (m (instHSub.hSub s j).cast) Bool.true)                                             (SetLike.instMembership.mem B j))                                     (RosnesHelmlingSpcFacets.IsValidBlockClass p m s.cast))))))                         (instHPow.hPow 2                           (Nat.card                             (Subtype fun j =>                               And (instLENat.le 1 j)                                 (And (instLENat.le j (instHDiv.hDiv (instHSub.hSub s 1) 2))                                   (Not                                     (SetLike.instMembership.mem (AddSubmonoid.closure (Finset.instSetLike.coe B))                                       j)))))))                       (And                         (And (Eq (instHMod.hMod s 2) 1)                             (Eq                               (instHAdd.hAdd B.card                                 (Nat.card                                   (Subtype fun j =>                                     And (instLENat.le 1 j)                                       (And (instLENat.le j (instHDiv.hDiv (instHSub.hSub s 1) 2))                                         (Not                                           (SetLike.instMembership.mem (AddSubmonoid.closure (Finset.instSetLike.coe B))                                             j))))))                               (instHDiv.hDiv (instHSub.hSub s 1) 2)) →                           Eq                             (Nat.card                               (Subtype fun m =>                                 And (Eq (m 0) Bool.false)                                   (And (RosnesHelmlingSpcFacets.IsSigma p m s.cast)                                     (And (Eq (m s.cast) Bool.true)                                       (And                                         (∀ (j : Nat),                                           instLENat.le 1 j →                                             instLENat.le j (instHDiv.hDiv (instHSub.hSub s 1) 2) →                                               Iff (Eq (m (instHSub.hSub s j).cast) Bool.true)                                                 (SetLike.instMembership.mem B j))                                         (And (RosnesHelmlingSpcFacets.IsValidBlockClass p m s.cast)                                           (RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m s.cast)))))))                             1)                         (Not                             (And (Eq (instHMod.hMod s 2) 1)                               (Eq                                 (instHAdd.hAdd B.card                                   (Nat.card                                     (Subtype fun j =>                                       And (instLENat.le 1 j)                                         (And (instLENat.le j (instHDiv.hDiv (instHSub.hSub s 1) 2))                                           (Not                                             (SetLike.instMembership.mem                                               (AddSubmonoid.closure (Finset.instSetLike.coe B)) j))))))                                 (instHDiv.hDiv (instHSub.hSub s 1) 2))) →                           Eq                             (Nat.card                               (Subtype fun m =>                                 And (Eq (m 0) Bool.false)                                   (And (RosnesHelmlingSpcFacets.IsSigma p m s.cast)                                     (And (Eq (m s.cast) Bool.true)                                       (And                                         (∀ (j : Nat),                                           instLENat.le 1 j →                                             instLENat.le j (instHDiv.hDiv (instHSub.hSub s 1) 2) →                                               Iff (Eq (m (instHSub.hSub s j).cast) Bool.true)                                                 (SetLike.instMembership.mem B j))                                         (And (RosnesHelmlingSpcFacets.IsValidBlockClass p m s.cast)                                           (RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m s.cast)))))))                             0))))",
+      "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19": "And   (And     (Eq       (Nat.card         (Subtype fun m =>           Exists fun σ =>             And (RosnesHelmlingSpcFacets.IsSigma 3 m σ) (RosnesHelmlingSpcFacets.IsValidBlockClass 3 m σ)))       3)     (Eq       (Nat.card         (Subtype fun m =>           Exists fun σ =>             And (RosnesHelmlingSpcFacets.IsSigma 3 m σ)               (And (RosnesHelmlingSpcFacets.IsValidBlockClass 3 m σ)                 (RosnesHelmlingSpcFacets.IsSymmetricBlockClass 3 m σ))))       2))   (And     (And       (Eq         (Nat.card           (Subtype fun m =>             Exists fun σ =>               And (RosnesHelmlingSpcFacets.IsSigma 5 m σ) (RosnesHelmlingSpcFacets.IsValidBlockClass 5 m σ)))         7)       (Eq         (Nat.card           (Subtype fun m =>             Exists fun σ =>               And (RosnesHelmlingSpcFacets.IsSigma 5 m σ)                 (And (RosnesHelmlingSpcFacets.IsValidBlockClass 5 m σ)                   (RosnesHelmlingSpcFacets.IsSymmetricBlockClass 5 m σ))))         3))     (And       (And         (Eq           (Nat.card             (Subtype fun m =>               Exists fun σ =>                 And (RosnesHelmlingSpcFacets.IsSigma 7 m σ) (RosnesHelmlingSpcFacets.IsValidBlockClass 7 m σ)))           17)         (Eq           (Nat.card             (Subtype fun m =>               Exists fun σ =>                 And (RosnesHelmlingSpcFacets.IsSigma 7 m σ)                   (And (RosnesHelmlingSpcFacets.IsValidBlockClass 7 m σ)                     (RosnesHelmlingSpcFacets.IsSymmetricBlockClass 7 m σ))))           5))       (And         (And           (Eq             (Nat.card               (Subtype fun m =>                 Exists fun σ =>                   And (RosnesHelmlingSpcFacets.IsSigma 11 m σ) (RosnesHelmlingSpcFacets.IsValidBlockClass 11 m σ)))             109)           (Eq             (Nat.card               (Subtype fun m =>                 Exists fun σ =>                   And (RosnesHelmlingSpcFacets.IsSigma 11 m σ)                     (And (RosnesHelmlingSpcFacets.IsValidBlockClass 11 m σ)                       (RosnesHelmlingSpcFacets.IsSymmetricBlockClass 11 m σ))))             11))         (And           (And             (Eq               (Nat.card                 (Subtype fun m =>                   Exists fun σ =>                     And (RosnesHelmlingSpcFacets.IsSigma 13 m σ) (RosnesHelmlingSpcFacets.IsValidBlockClass 13 m σ)))               261)             (Eq               (Nat.card                 (Subtype fun m =>                   Exists fun σ =>                     And (RosnesHelmlingSpcFacets.IsSigma 13 m σ)                       (And (RosnesHelmlingSpcFacets.IsValidBlockClass 13 m σ)                         (RosnesHelmlingSpcFacets.IsSymmetricBlockClass 13 m σ))))               17))           (And             (And               (Eq                 (Nat.card                   (Subtype fun m =>                     Exists fun σ =>                       And (RosnesHelmlingSpcFacets.IsSigma 17 m σ) (RosnesHelmlingSpcFacets.IsValidBlockClass 17 m σ)))                 1621)               (Eq                 (Nat.card                   (Subtype fun m =>                     Exists fun σ =>                       And (RosnesHelmlingSpcFacets.IsSigma 17 m σ)                         (And (RosnesHelmlingSpcFacets.IsValidBlockClass 17 m σ)                           (RosnesHelmlingSpcFacets.IsSymmetricBlockClass 17 m σ))))                 32))             (And               (Eq                 (Nat.card                   (Subtype fun m =>                     Exists fun σ =>                       And (RosnesHelmlingSpcFacets.IsSigma 19 m σ) (RosnesHelmlingSpcFacets.IsValidBlockClass 19 m σ)))                 4085)               (Eq                 (Nat.card                   (Subtype fun m =>                     Exists fun σ =>                       And (RosnesHelmlingSpcFacets.IsSigma 19 m σ)                         (And (RosnesHelmlingSpcFacets.IsValidBlockClass 19 m σ)                           (RosnesHelmlingSpcFacets.IsSymmetricBlockClass 19 m σ))))                 47)))))))",
+      "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask": "∀ (p : Nat) [inst : Fact (Nat.Prime p)],   instLENat.le 3 p →     ∀ (m : ZMod p → Bool) (σ : ZMod p),       And         (Iff           (And (Eq (m 0) Bool.false)             (And (RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ)               (∀ (a : ZMod p),                 Ne a 0 →                   Eq                     (instHAdd.hAdd (RosnesHelmlingSpcFacets.t0 p m a)                       (RosnesHelmlingSpcFacets.t0 p m (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a)))                     (instHMul.hMul 2 p.cast))))           (And             (∀ (j : ZMod p),               Eq (m j) ((instDecidableEqNat (instHMod.hMod j.val 2) 1).decide (Eq (instHMod.hMod j.val 2) 1)))             (Eq σ (-2))))         ((∀ (j : ZMod p),             Eq (m j) ((instDecidableEqNat (instHMod.hMod j.val 2) 1).decide (Eq (instHMod.hMod j.val 2) 1))) →           Eq σ (-2) →             And (Eq (RosnesHelmlingSpcFacets.t0 p m σ) (instHSub.hSub (instHMul.hMul 2 p.cast) 2))               (And                 (∀ (x : ZMod p),                   Ne x 0 →                     Eq (RosnesHelmlingSpcFacets.t0 p m (instHSub.hSub x 2))                       (instHSub.hSub (RosnesHelmlingSpcFacets.t0 p m x) 2))                 (And (RosnesHelmlingSpcFacets.IsSigma p m σ) (RosnesHelmlingSpcFacets.IsValidBlockClass p m σ))))"
+    },
+    "verify_axiom_queries_count": 37,
+    "trusted_definition_surface": [
+      "RosnesHelmlingSpcFacets.IsFacetDefiningAt (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.IsSigma (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.IsSymmetricBlockClass (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.IsTightPairAdditive (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.IsValidBlockClass (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.IsValidBlockClass._proof_1 (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.IsFacetDefiningAt (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.IsSigma (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.IsSymmetricBlockClass (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.IsValidBlockClass (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.IsValidBlockClass._proof_2 (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.blockSlack (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.blockSlack._proof_2 (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.blockSlack._proof_4 (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.cwDiff (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.cwDiff.match_1 (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.standalone_iff_original_target._proof_2 (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.t0 (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.tBlock (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.OriginalTarget.tightDiffSet (RosnesHelmlingSpcFacets.TargetBridge)",
+      "RosnesHelmlingSpcFacets.blockSlack (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.blockSlack._proof_1 (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.blockSlack._proof_2 (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.cwDiff (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.cwDiff.match_1 (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.exists_missing_last_coord_of_not_sym._proof_2 (RosnesHelmlingSpcFacets.Basic)",
+      "RosnesHelmlingSpcFacets.exists_missing_last_coord_of_not_sym._proof_4 (RosnesHelmlingSpcFacets.Basic)",
+      "RosnesHelmlingSpcFacets.facet_imp_symmetric._proof_1 (RosnesHelmlingSpcFacets.Assembly)",
+      "RosnesHelmlingSpcFacets.fin_sum_prefix_last._proof_2 (RosnesHelmlingSpcFacets.Basic)",
+      "RosnesHelmlingSpcFacets.fin_sum_prefix_last._proof_4 (RosnesHelmlingSpcFacets.Basic)",
+      "RosnesHelmlingSpcFacets.isFacetDefiningAt_of_normal_unique._proof_1 (RosnesHelmlingSpcFacets.Assembly)",
+      "RosnesHelmlingSpcFacets.m11Mask (RosnesHelmlingSpcFacets.WitnessP11)",
+      "RosnesHelmlingSpcFacets.m11Mask._proof_1 (RosnesHelmlingSpcFacets.WitnessP11)",
+      "RosnesHelmlingSpcFacets.m11Mask._proof_2 (RosnesHelmlingSpcFacets.WitnessP11)",
+      "RosnesHelmlingSpcFacets.t0 (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.tBlock (RosnesHelmlingSpcFacets.Defs)",
+      "RosnesHelmlingSpcFacets.tightDiffSet (RosnesHelmlingSpcFacets.Defs)"
+    ],
+    "custom_definition_count": 37,
+    "spec_comparator_checked": 16,
+    "spec_comparator_theorems_checked": 6,
+    "spec_comparator_definitions_checked": 10,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "RosnesHelmlingSpcFacets.rosnes_helmling_facet_iff_symmetric": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)], 3 ≤ p → ∀ (d : ℕ) (hd : 3 ≤ d) (m : ZMod p → Bool) (σ : ZMod p), RosnesHelmlingSpcFacets.IsSigma p m σ → RosnesHelmlingSpcFacets.IsValidBlockClass p m σ → (RosnesHelmlingSpcFacets.IsFacetDefiningAt p d ⋯ m σ ↔ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ)",
+      "RosnesHelmlingSpcFacets.p11_length3_facet_not_symmetric": "∃ (m : ZMod 11 → Bool) (σ : ZMod 11), (∀ (j : ZMod 11), m j = decide (j = 3 ∨ j = 4)) ∧ σ = 4 ∧ m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma 11 m σ ∧ ¬RosnesHelmlingSpcFacets.IsSymmetricBlockClass 11 m σ ∧ (∀ (c : Fin 3 → ZMod 11), ∑ i : Fin 3, c i = 0 → RosnesHelmlingSpcFacets.blockSlack 11 3 ⋯ m σ c ≤ 0) ∧ RosnesHelmlingSpcFacets.IsFacetDefiningAt 11 3 ⋯ m σ ∧ ¬RosnesHelmlingSpcFacets.IsValidBlockClass 11 m σ ∧ ∃ (c : Fin 4 → ZMod 11), c 0 = 10 ∧ c 1 = 10 ∧ c 2 = 10 ∧ c 3 = 3 ∧ ∑ i : Fin 4, c i = 0 ∧ RosnesHelmlingSpcFacets.blockSlack 11 4 ⋯ m σ c = 11",
+      "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure": "∀ (p : ℕ) [inst : NeZero p], 3 ≤ p → ∀ (m : ZMod p → Bool) (σ : ZMod p), m 0 = false → RosnesHelmlingSpcFacets.IsSigma p m σ → (m σ = false → RosnesHelmlingSpcFacets.IsValidBlockClass p m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ) ∧ (m σ = true → (RosnesHelmlingSpcFacets.IsValidBlockClass p m σ ↔ σ.val ∉ AddSubmonoid.closure {a : ℕ | ∃ (i : ℕ), 1 ≤ i ∧ i < σ.val ∧ m ↑i = true ∧ a = σ.val - i}))",
+      "RosnesHelmlingSpcFacets.reduced_lower_subset_counts": "∀ (p : ℕ) [inst : NeZero p], 3 ≤ p → ∀ (s : ℕ), 1 ≤ s → s < p → ∀ (B : Finset ℕ), (∀ b ∈ B, 1 ≤ b ∧ b ≤ (s - 1) / 2) → (∀ (m : ZMod p → Bool), m 0 = false → RosnesHelmlingSpcFacets.IsSigma p m ↑s → m ↑s = true → (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) → (RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s ↔ s ∉ AddSubmonoid.closure ↑B ∧ (s % 2 = 0 → m ↑(s / 2) = false) ∧ ∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → m ↑j = true → j ∉ AddSubmonoid.closure ↑B)) ∧ (s ∈ AddSubmonoid.closure ↑B → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m ↑s ∧ m ↑s = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s } = 0 ∧ Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m ↑s ∧ m ↑s = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m ↑s } = 0) ∧ (s ∉ AddSubmonoid.closure ↑B → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m ↑s ∧ m ↑s = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s } = 2 ^ Nat.card { j : ℕ // 1 ≤ j ∧ j ≤ (s - 1) / 2 ∧ j ∉ AddSubmonoid.closure ↑B } ∧ (s % 2 = 1 ∧ B.card + Nat.card { j : ℕ // 1 ≤ j ∧ j ≤ (s - 1) / 2 ∧ j ∉ AddSubmonoid.closure ↑B } = (s - 1) / 2 → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m ↑s ∧ m ↑s = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m ↑s } = 1) ∧ (¬(s % 2 = 1 ∧ B.card + Nat.card { j : ℕ // 1 ≤ j ∧ j ≤ (s - 1) / 2 ∧ j ∉ AddSubmonoid.closure ↑B } = (s - 1) / 2) → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m ↑s ∧ m ↑s = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m ↑s } = 0))",
+      "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19": "(Nat.card { m : ZMod 3 → Bool // ∃ (σ : ZMod 3), RosnesHelmlingSpcFacets.IsSigma 3 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 3 m σ } = 3 ∧ Nat.card { m : ZMod 3 → Bool // ∃ (σ : ZMod 3), RosnesHelmlingSpcFacets.IsSigma 3 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 3 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 3 m σ } = 2) ∧ (Nat.card { m : ZMod 5 → Bool // ∃ (σ : ZMod 5), RosnesHelmlingSpcFacets.IsSigma 5 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 5 m σ } = 7 ∧ Nat.card { m : ZMod 5 → Bool // ∃ (σ : ZMod 5), RosnesHelmlingSpcFacets.IsSigma 5 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 5 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 5 m σ } = 3) ∧ (Nat.card { m : ZMod 7 → Bool // ∃ (σ : ZMod 7), RosnesHelmlingSpcFacets.IsSigma 7 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 7 m σ } = 17 ∧ Nat.card { m : ZMod 7 → Bool // ∃ (σ : ZMod 7), RosnesHelmlingSpcFacets.IsSigma 7 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 7 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 7 m σ } = 5) ∧ (Nat.card { m : ZMod 11 → Bool // ∃ (σ : ZMod 11), RosnesHelmlingSpcFacets.IsSigma 11 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 11 m σ } = 109 ∧ Nat.card { m : ZMod 11 → Bool // ∃ (σ : ZMod 11), RosnesHelmlingSpcFacets.IsSigma 11 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 11 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 11 m σ } = 11) ∧ (Nat.card { m : ZMod 13 → Bool // ∃ (σ : ZMod 13), RosnesHelmlingSpcFacets.IsSigma 13 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 13 m σ } = 261 ∧ Nat.card { m : ZMod 13 → Bool // ∃ (σ : ZMod 13), RosnesHelmlingSpcFacets.IsSigma 13 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 13 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 13 m σ } = 17) ∧ (Nat.card { m : ZMod 17 → Bool // ∃ (σ : ZMod 17), RosnesHelmlingSpcFacets.IsSigma 17 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 17 m σ } = 1621 ∧ Nat.card { m : ZMod 17 → Bool // ∃ (σ : ZMod 17), RosnesHelmlingSpcFacets.IsSigma 17 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 17 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 17 m σ } = 32) ∧ Nat.card { m : ZMod 19 → Bool // ∃ (σ : ZMod 19), RosnesHelmlingSpcFacets.IsSigma 19 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 19 m σ } = 4085 ∧ Nat.card { m : ZMod 19 → Bool // ∃ (σ : ZMod 19), RosnesHelmlingSpcFacets.IsSigma 19 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 19 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 19 m σ } = 47",
+      "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)], 3 ≤ p → ∀ (m : ZMod p → Bool) (σ : ZMod p), ((m 0 = false ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ ∧ ∀ (a : ZMod p), a ≠ 0 → RosnesHelmlingSpcFacets.t0 p m a + RosnesHelmlingSpcFacets.t0 p m (-a) = 2 * ↑p) ↔ (∀ (j : ZMod p), m j = decide (j.val % 2 = 1)) ∧ σ = -2) ∧ ((∀ (j : ZMod p), m j = decide (j.val % 2 = 1)) → σ = -2 → RosnesHelmlingSpcFacets.t0 p m σ = 2 * ↑p - 2 ∧ (∀ (x : ZMod p), x ≠ 0 → RosnesHelmlingSpcFacets.t0 p m (x - 2) = RosnesHelmlingSpcFacets.t0 p m x - 2) ∧ RosnesHelmlingSpcFacets.IsSigma p m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m σ)"
+    },
+    "statement_sha256": {
+      "RosnesHelmlingSpcFacets.rosnes_helmling_facet_iff_symmetric": "2d088c1a4532e4fcd2846ddb4f826b1d0b199066e1c4ad9a67ddedd860342c78",
+      "RosnesHelmlingSpcFacets.p11_length3_facet_not_symmetric": "063d7decbd7770d47c286a6870311582426a09bc573d11320877dc608958c601",
+      "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure": "dec63a33717e791d0e725647ce008ba5ba2b1898a21233eac19bb554f8f73196",
+      "RosnesHelmlingSpcFacets.reduced_lower_subset_counts": "b8d2ec7f3e53611767f28d22d93ed8f7f3bea6de3fc1313d86fc613d0b06555d",
+      "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19": "9793bd5bd9faefd4e58b7b5f44b40be3fba2ff960b46540dc6dacbc4689a428f",
+      "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask": "909feac305e6ab6e0d01ccc83d057ee2c76176017ca6605e4424223dae2b65f2"
+    },
+    "binders": {
+      "RosnesHelmlingSpcFacets.rosnes_helmling_facet_iff_symmetric": 9,
+      "RosnesHelmlingSpcFacets.p11_length3_facet_not_symmetric": 0,
+      "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure": 7,
+      "RosnesHelmlingSpcFacets.reduced_lower_subset_counts": 8,
+      "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19": 0,
+      "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask": 5
+    },
+    "witness_coverage": {
+      "RosnesHelmlingSpcFacets.rosnes_helmling_facet_iff_symmetric": "required",
+      "RosnesHelmlingSpcFacets.p11_length3_facet_not_symmetric": "inapplicable",
+      "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure": "required",
+      "RosnesHelmlingSpcFacets.reduced_lower_subset_counts": "required",
+      "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19": "inapplicable",
+      "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask": "required"
+    },
+    "nonvacuity": {
+      "RosnesHelmlingSpcFacets.rosnes_helmling_facet_iff_symmetric": "∃ (p : ℕ) (inst : Fact (Nat.Prime p)) (_ : 3 ≤ p) (d : ℕ) (_ : 3 ≤ d) (m : ZMod p → Bool) (σ : ZMod p) (_ : RosnesHelmlingSpcFacets.IsSigma p m σ) (_ : RosnesHelmlingSpcFacets.IsValidBlockClass p m σ), True",
+      "RosnesHelmlingSpcFacets.p11_length3_facet_not_symmetric": "True",
+      "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure": "∃ (p : ℕ) (inst : NeZero p) (_ : 3 ≤ p) (m : ZMod p → Bool) (σ : ZMod p) (_ : m 0 = false) (_ : RosnesHelmlingSpcFacets.IsSigma p m σ), True",
+      "RosnesHelmlingSpcFacets.reduced_lower_subset_counts": "∃ (p : ℕ) (_ : NeZero p) (_ : 3 ≤ p) (s : ℕ) (_ : 1 ≤ s) (_ : s < p) (B : Finset ℕ) (_ : ∀ b ∈ B, 1 ≤ b ∧ b ≤ (s - 1) / 2), True",
+      "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19": "True",
+      "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask": "∃ (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : 3 ≤ p) (m : ZMod p → Bool) (σ : ZMod p), True"
+    },
+    "witnesses": {
+      "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask": [
+        "RosnesHelmlingSpcFacets.Sanity.witness_caseB_iff_alternating_mask"
+      ],
+      "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure": [
+        "RosnesHelmlingSpcFacets.Sanity.witness_isValidBlockClass_iff_not_mem_closure"
+      ],
+      "RosnesHelmlingSpcFacets.p11_length3_facet_not_symmetric": [],
+      "RosnesHelmlingSpcFacets.reduced_lower_subset_counts": [
+        "RosnesHelmlingSpcFacets.Sanity.witness_reduced_lower_subset_counts"
+      ],
+      "RosnesHelmlingSpcFacets.rosnes_helmling_facet_iff_symmetric": [
+        "RosnesHelmlingSpcFacets.Sanity.witness_rosnes_helmling_facet_iff_symmetric"
+      ],
+      "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19": []
+    },
+    "surface": [
+      "RosnesHelmlingSpcFacets.IsSymmetricBlockClass",
+      "RosnesHelmlingSpcFacets.t0",
+      "RosnesHelmlingSpcFacets.IsFacetDefiningAt",
+      "RosnesHelmlingSpcFacets.tightDiffSet",
+      "RosnesHelmlingSpcFacets.cwDiff",
+      "RosnesHelmlingSpcFacets.blockSlack",
+      "RosnesHelmlingSpcFacets.tBlock",
+      "RosnesHelmlingSpcFacets.IsValidBlockClass",
+      "RosnesHelmlingSpcFacets.IsSigma"
+    ],
+    "domain_model_surface": [
+      "RosnesHelmlingSpcFacets.IsSymmetricBlockClass",
+      "RosnesHelmlingSpcFacets.t0",
+      "RosnesHelmlingSpcFacets.IsFacetDefiningAt",
+      "RosnesHelmlingSpcFacets.tightDiffSet",
+      "RosnesHelmlingSpcFacets.cwDiff",
+      "RosnesHelmlingSpcFacets.blockSlack",
+      "RosnesHelmlingSpcFacets.tBlock",
+      "RosnesHelmlingSpcFacets.IsValidBlockClass",
+      "RosnesHelmlingSpcFacets.IsSigma"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "RosnesHelmlingSpcFacets.IsFacetDefiningAt",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "RosnesHelmlingSpcFacets.blockSlack",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+        "details": [
+          "Nat.card"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19",
+        "details": [
+          "Nat.card"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.tBlock"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.tBlock_p3_zero_two_one_ne_zero",
+        "statement": "RosnesHelmlingSpcFacets.tBlock 3 (fun (x : ZMod 3) => false) 2 1 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.blockSlack",
+          "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4._proof_2",
+          "RosnesHelmlingSpcFacets.Sanity.m11"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4_ne_zero",
+        "statement": "RosnesHelmlingSpcFacets.blockSlack 11 4 RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4._proof_2 RosnesHelmlingSpcFacets.Sanity.m11 4 ![10, 10, 10, 3] ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.cwDiff"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.cwDiff_p3_nonzero_entry",
+        "statement": "RosnesHelmlingSpcFacets.cwDiff 3 3 ![1, 2, 0] (0, 1) ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsSigma"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.isSigma_p3_zero",
+        "statement": "RosnesHelmlingSpcFacets.IsSigma 3 (fun (x : ZMod 3) => false) 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.t0"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.t0_p3_zero_two",
+        "statement": "RosnesHelmlingSpcFacets.t0 3 (fun (x : ZMod 3) => false) 2 = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.cwDiff"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.cwDiff_p3_zero_origin",
+        "statement": "RosnesHelmlingSpcFacets.cwDiff 3 3 (fun (x : Fin 3) => 0) (0, 0) = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsValidBlockClass"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.isValidBlockClass_p3_zero",
+        "statement": "RosnesHelmlingSpcFacets.IsValidBlockClass 3 (fun (x : ZMod 3) => false) 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsSymmetricBlockClass"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.isSymmetricBlockClass_p3_zero",
+        "statement": "RosnesHelmlingSpcFacets.IsSymmetricBlockClass 3 (fun (x : ZMod 3) => false) 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.blockSlack",
+          "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4._proof_2",
+          "RosnesHelmlingSpcFacets.Sanity.m11"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4",
+        "statement": "RosnesHelmlingSpcFacets.blockSlack 11 4 RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4._proof_2 RosnesHelmlingSpcFacets.Sanity.m11 4 ![10, 10, 10, 3] = 11"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsFacetDefiningAt",
+          "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2",
+          "RosnesHelmlingSpcFacets.Sanity.m3_single"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.not_isFacetDefiningAt_p3_d3_single",
+        "statement": "¬RosnesHelmlingSpcFacets.IsFacetDefiningAt 3 3 RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2 RosnesHelmlingSpcFacets.Sanity.m3_single 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsSigma",
+          "RosnesHelmlingSpcFacets.Sanity.m11"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.isSigma_p11_witness",
+        "statement": "RosnesHelmlingSpcFacets.IsSigma 11 RosnesHelmlingSpcFacets.Sanity.m11 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsSymmetricBlockClass",
+          "RosnesHelmlingSpcFacets.Sanity.m11"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.not_isSymmetricBlockClass_p11_witness",
+        "statement": "¬RosnesHelmlingSpcFacets.IsSymmetricBlockClass 11 RosnesHelmlingSpcFacets.Sanity.m11 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.tightDiffSet",
+          "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.const_two_not_mem_tightDiffSet_p3_d3",
+        "statement": "(fun (x : Fin 3 × ZMod 3) => 2) ∉ RosnesHelmlingSpcFacets.tightDiffSet 3 3 RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2 (fun (x : ZMod 3) => false) 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsFacetDefiningAt",
+          "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.isFacetDefiningAt_p3_d3_zero",
+        "statement": "RosnesHelmlingSpcFacets.IsFacetDefiningAt 3 3 RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2 (fun (x : ZMod 3) => false) 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.blockSlack",
+          "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2",
+          "RosnesHelmlingSpcFacets.Sanity.m11"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d3_tight",
+        "statement": "RosnesHelmlingSpcFacets.blockSlack 11 3 RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2 RosnesHelmlingSpcFacets.Sanity.m11 4 ![10, 10, 2] = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsSigma"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.not_isSigma_p3_zero_at_0",
+        "statement": "¬RosnesHelmlingSpcFacets.IsSigma 3 (fun (x : ZMod 3) => false) 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsFacetDefiningAt",
+          "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2",
+          "RosnesHelmlingSpcFacets.Sanity.m11"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.isFacetDefiningAt_p11_witness_d3",
+        "statement": "RosnesHelmlingSpcFacets.IsFacetDefiningAt 11 3 RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2 RosnesHelmlingSpcFacets.Sanity.m11 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.t0"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.t0_p3_zero_two_ne_zero",
+        "statement": "RosnesHelmlingSpcFacets.t0 3 (fun (x : ZMod 3) => false) 2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsSigma",
+          "RosnesHelmlingSpcFacets.IsValidBlockClass"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.witness_rosnes_helmling_facet_iff_symmetric",
+        "statement": "∃ (p : ℕ) (hpf : Fact (Nat.Prime p)) (_ : 3 ≤ p) (d : ℕ) (_ : 3 ≤ d) (m : ZMod p → Bool) (σ : ZMod p) (_ : RosnesHelmlingSpcFacets.IsSigma p m σ) (_ : RosnesHelmlingSpcFacets.IsValidBlockClass p m σ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.tightDiffSet",
+          "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2",
+          "RosnesHelmlingSpcFacets.cwDiff"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3",
+        "statement": "(RosnesHelmlingSpcFacets.cwDiff 3 3 fun (x : Fin 3) => 0) ∈ RosnesHelmlingSpcFacets.tightDiffSet 3 3 RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2 (fun (x : ZMod 3) => false) 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsValidBlockClass",
+          "RosnesHelmlingSpcFacets.Sanity.m3_single"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.isValidBlockClass_p3_single",
+        "statement": "RosnesHelmlingSpcFacets.IsValidBlockClass 3 RosnesHelmlingSpcFacets.Sanity.m3_single 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.tBlock"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.tBlock_p3_zero_two_one",
+        "statement": "RosnesHelmlingSpcFacets.tBlock 3 (fun (x : ZMod 3) => false) 2 1 = -2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "RosnesHelmlingSpcFacets.Sanity.witness_reduced_lower_subset_counts",
+        "statement": "∃ (p : ℕ) (_ : NeZero p) (_ : 3 ≤ p) (s : ℕ) (_ : 1 ≤ s) (_ : s < p) (B : Finset ℕ) (_ : ∀ b ∈ B, 1 ≤ b ∧ b ≤ (s - 1) / 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsSigma"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.witness_isValidBlockClass_iff_not_mem_closure",
+        "statement": "∃ (p : ℕ) (x : NeZero p) (_ : 3 ≤ p) (m : ZMod p → Bool) (σ : ZMod p) (_ : m 0 = false) (_ : RosnesHelmlingSpcFacets.IsSigma p m σ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsSymmetricBlockClass",
+          "RosnesHelmlingSpcFacets.Sanity.m3_single"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.not_isSymmetricBlockClass_p3_single",
+        "statement": "¬RosnesHelmlingSpcFacets.IsSymmetricBlockClass 3 RosnesHelmlingSpcFacets.Sanity.m3_single 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsValidBlockClass",
+          "RosnesHelmlingSpcFacets.Sanity.m11"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.not_isValidBlockClass_p11_witness",
+        "statement": "¬RosnesHelmlingSpcFacets.IsValidBlockClass 11 RosnesHelmlingSpcFacets.Sanity.m11 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.IsSigma",
+          "RosnesHelmlingSpcFacets.Sanity.m3_single"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.isSigma_p3_single",
+        "statement": "RosnesHelmlingSpcFacets.IsSigma 3 RosnesHelmlingSpcFacets.Sanity.m3_single 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "RosnesHelmlingSpcFacets.Sanity.witness_caseB_iff_alternating_mask",
+        "statement": "∃ (p : ℕ) (_ : Fact (Nat.Prime p)) (_ : 3 ≤ p) (m : ZMod p → Bool) (σ : ZMod p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "RosnesHelmlingSpcFacets.blockSlack",
+          "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2",
+          "RosnesHelmlingSpcFacets.Sanity.m11"
+        ],
+        "name": "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d3_ne_zero",
+        "statement": "RosnesHelmlingSpcFacets.blockSlack 11 3 RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3._proof_2 RosnesHelmlingSpcFacets.Sanity.m11 4 ![1, 1, 9] ≠ 0"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d3_tight",
+        "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4",
+        "RosnesHelmlingSpcFacets.Sanity.cwDiff_p3_zero_origin",
+        "RosnesHelmlingSpcFacets.Sanity.isFacetDefiningAt_p11_witness_d3",
+        "RosnesHelmlingSpcFacets.Sanity.isFacetDefiningAt_p3_d3_zero",
+        "RosnesHelmlingSpcFacets.Sanity.isSigma_p11_witness",
+        "RosnesHelmlingSpcFacets.Sanity.isSigma_p3_single",
+        "RosnesHelmlingSpcFacets.Sanity.isSigma_p3_zero",
+        "RosnesHelmlingSpcFacets.Sanity.isSymmetricBlockClass_p3_zero",
+        "RosnesHelmlingSpcFacets.Sanity.isValidBlockClass_p3_single",
+        "RosnesHelmlingSpcFacets.Sanity.isValidBlockClass_p3_zero",
+        "RosnesHelmlingSpcFacets.Sanity.t0_p3_zero_two",
+        "RosnesHelmlingSpcFacets.Sanity.tBlock_p3_zero_two_one",
+        "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3"
+      ],
+      "negative": [
+        "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d3_ne_zero",
+        "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4_ne_zero",
+        "RosnesHelmlingSpcFacets.Sanity.const_two_not_mem_tightDiffSet_p3_d3",
+        "RosnesHelmlingSpcFacets.Sanity.cwDiff_p3_nonzero_entry",
+        "RosnesHelmlingSpcFacets.Sanity.not_isFacetDefiningAt_p3_d3_single",
+        "RosnesHelmlingSpcFacets.Sanity.not_isSigma_p3_zero_at_0",
+        "RosnesHelmlingSpcFacets.Sanity.not_isSymmetricBlockClass_p11_witness",
+        "RosnesHelmlingSpcFacets.Sanity.not_isSymmetricBlockClass_p3_single",
+        "RosnesHelmlingSpcFacets.Sanity.not_isValidBlockClass_p11_witness",
+        "RosnesHelmlingSpcFacets.Sanity.t0_p3_zero_two_ne_zero",
+        "RosnesHelmlingSpcFacets.Sanity.tBlock_p3_zero_two_one_ne_zero"
+      ]
+    }
+  }
+}

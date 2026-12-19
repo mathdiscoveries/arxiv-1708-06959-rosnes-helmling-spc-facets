@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "RosnesHelmlingSpcFacets.rosnes_helmling_facet_iff_symmetric",
+    "RosnesHelmlingSpcFacets.p11_length3_facet_not_symmetric",
+    "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure",
+    "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+    "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19",
+    "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}

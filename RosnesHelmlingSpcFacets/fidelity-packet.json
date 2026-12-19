@@ -1,0 +1,190 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "RosnesHelmlingSpcFacets.IsFacetDefiningAt",
+      "type": "(p d : ℕ) → [NeZero p] → 1 ≤ d → (ZMod p → Bool) → ZMod p → Prop",
+      "value": "fun (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ : ZMod p) =>\n  Module.finrank ℝ ↥(Submodule.span ℝ (RosnesHelmlingSpcFacets.tightDiffSet p d hd m σ)) = d * (p - 1) - 1"
+    },
+    {
+      "kind": "def",
+      "name": "RosnesHelmlingSpcFacets.IsSigma",
+      "type": "(p : ℕ) → [NeZero p] → (ZMod p → Bool) → ZMod p → Prop",
+      "value": "fun (p : ℕ) [NeZero p] (m : ZMod p → Bool) (σ : ZMod p) =>\n  ∀ (j : ZMod p), RosnesHelmlingSpcFacets.t0 p m j ≤ RosnesHelmlingSpcFacets.t0 p m σ"
+    },
+    {
+      "kind": "def",
+      "name": "RosnesHelmlingSpcFacets.IsSymmetricBlockClass",
+      "type": "(p : ℕ) → [NeZero p] → (ZMod p → Bool) → ZMod p → Prop",
+      "value": "fun (p : ℕ) [NeZero p] (m : ZMod p → Bool) (σ : ZMod p) =>\n  ∀ (x : ZMod p),\n    ∃ (y : ZMod p),\n      RosnesHelmlingSpcFacets.t0 p m x + RosnesHelmlingSpcFacets.t0 p m y = RosnesHelmlingSpcFacets.t0 p m σ"
+    },
+    {
+      "equations": [
+        {
+          "name": "RosnesHelmlingSpcFacets.IsValidBlockClass.eq_1",
+          "statement": "∀ (p : ℕ) [inst : NeZero p] (m : ZMod p → Bool) (σ : ZMod p), RosnesHelmlingSpcFacets.IsValidBlockClass p m σ = (m 0 = false ∧ ∀ (d : ℕ) (hd : 3 ≤ d) (c : Fin d → ZMod p), ∑ i : Fin d, c i = 0 → RosnesHelmlingSpcFacets.blockSlack p d ⋯ m σ c ≤ 0)"
+        }
+      ],
+      "kind": "def",
+      "name": "RosnesHelmlingSpcFacets.IsValidBlockClass",
+      "type": "(p : ℕ) → [NeZero p] → (ZMod p → Bool) → ZMod p → Prop",
+      "value": "fun (p : ℕ) [NeZero p] (m : ZMod p → Bool) (σ : ZMod p) =>\n  m 0 = false ∧\n    ∀ (d : ℕ) (hd : 3 ≤ d) (c : Fin d → ZMod p),\n      ∑ i : Fin d, c i = 0 → RosnesHelmlingSpcFacets.blockSlack p d ⋯ m σ c ≤ 0"
+    },
+    {
+      "equations": [
+        {
+          "name": "RosnesHelmlingSpcFacets.blockSlack.eq_1",
+          "statement": "∀ (p d : ℕ) [inst : NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ : ZMod p) (c : Fin d → ZMod p), RosnesHelmlingSpcFacets.blockSlack p d hd m σ c = ∑ i : Fin (d - 1), RosnesHelmlingSpcFacets.tBlock p m σ (c ⟨(↑i : ℕ), ⋯⟩) + RosnesHelmlingSpcFacets.tBlock p m 0 (c ⟨d - 1, ⋯⟩)"
+        }
+      ],
+      "kind": "def",
+      "name": "RosnesHelmlingSpcFacets.blockSlack",
+      "type": "(p d : ℕ) → [NeZero p] → 1 ≤ d → (ZMod p → Bool) → ZMod p → (Fin d → ZMod p) → ℤ",
+      "value": "fun (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ : ZMod p) (c : Fin d → ZMod p) =>\n  ∑ i : Fin (d - 1), RosnesHelmlingSpcFacets.tBlock p m σ (c ⟨↑i, ⋯⟩) +\n    RosnesHelmlingSpcFacets.tBlock p m 0 (c ⟨d - 1, ⋯⟩)",
+      "value_typed": "fun (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ : ZMod p) (c : Fin d → ZMod p) =>\n  ∑ i : Fin (d - 1), RosnesHelmlingSpcFacets.tBlock p m σ (c ⟨(↑i : ℕ), ⋯⟩) +\n    RosnesHelmlingSpcFacets.tBlock p m 0 (c ⟨d - 1, ⋯⟩)"
+    },
+    {
+      "kind": "def",
+      "name": "RosnesHelmlingSpcFacets.cwDiff",
+      "type": "(p d : ℕ) → [NeZero p] → (Fin d → ZMod p) → Fin d × ZMod p → ℝ",
+      "value": "fun (p d : ℕ) [NeZero p] (c : Fin d → ZMod p) (x : Fin d × ZMod p) =>\n  match x with\n  | (i, a) => (if c i = a then 1 else 0) - if 0 = a then 1 else 0"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "RosnesHelmlingSpcFacets.t0",
+      "type": "(p : ℕ) → [NeZero p] → (ZMod p → Bool) → ZMod p → ℤ",
+      "value": "fun (p : ℕ) [NeZero p] (m : ZMod p → Bool) (j : ZMod p) => ↑j.val + if m j = true then ↑p else 0",
+      "value_typed": "fun (p : ℕ) [NeZero p] (m : ZMod p → Bool) (j : ZMod p) => (↑j.val : ℤ) + if m j = true then (↑p : ℤ) else 0"
+    },
+    {
+      "kind": "def",
+      "name": "RosnesHelmlingSpcFacets.tBlock",
+      "type": "(p : ℕ) → [NeZero p] → (ZMod p → Bool) → ZMod p → ZMod p → ℤ",
+      "value": "fun (p : ℕ) [NeZero p] (m : ZMod p → Bool) (k j : ZMod p) =>\n  RosnesHelmlingSpcFacets.t0 p m (j + k) - RosnesHelmlingSpcFacets.t0 p m k"
+    },
+    {
+      "kind": "def",
+      "name": "RosnesHelmlingSpcFacets.tightDiffSet",
+      "type": "(p d : ℕ) → [NeZero p] → 1 ≤ d → (ZMod p → Bool) → ZMod p → Set (Fin d × ZMod p → ℝ)",
+      "value": "fun (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ : ZMod p) =>\n  {v : Fin d × ZMod p → ℝ |\n    ∃ (c : Fin d → ZMod p),\n      ∑ i : Fin d, c i = 0 ∧\n        RosnesHelmlingSpcFacets.blockSlack p d hd m σ c = 0 ∧ v = RosnesHelmlingSpcFacets.cwDiff p d c}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "RosnesHelmlingSpcFacets.IsFacetDefiningAt",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "RosnesHelmlingSpcFacets.blockSlack",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "kind": "modulo_operator"
+    },
+    {
+      "declaration": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "name": "RosnesHelmlingSpcFacets.caseB_iff_alternating_mask",
+      "statement": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)], 3 ≤ p → ∀ (m : ZMod p → Bool) (σ : ZMod p), ((m 0 = false ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ ∧ ∀ (a : ZMod p), a ≠ 0 → RosnesHelmlingSpcFacets.t0 p m a + RosnesHelmlingSpcFacets.t0 p m (-a) = 2 * ↑p) ↔ (∀ (j : ZMod p), m j = decide (j.val % 2 = 1)) ∧ σ = -2) ∧ ((∀ (j : ZMod p), m j = decide (j.val % 2 = 1)) → σ = -2 → RosnesHelmlingSpcFacets.t0 p m σ = 2 * ↑p - 2 ∧ (∀ (x : ZMod p), x ≠ 0 → RosnesHelmlingSpcFacets.t0 p m (x - 2) = RosnesHelmlingSpcFacets.t0 p m x - 2) ∧ RosnesHelmlingSpcFacets.IsSigma p m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m σ)",
+      "statement_sha256": "909feac305e6ab6e0d01ccc83d057ee2c76176017ca6605e4424223dae2b65f2",
+      "statement_typed": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)], 3 ≤ p → ∀ (m : ZMod p → Bool) (σ : ZMod p), ((m 0 = false ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ ∧ ∀ (a : ZMod p), a ≠ 0 → RosnesHelmlingSpcFacets.t0 p m a + RosnesHelmlingSpcFacets.t0 p m (-a) = 2 * (↑p : ℤ)) ↔ (∀ (j : ZMod p), m j = decide (j.val % 2 = 1)) ∧ σ = -2) ∧ ((∀ (j : ZMod p), m j = decide (j.val % 2 = 1)) → σ = -2 → RosnesHelmlingSpcFacets.t0 p m σ = 2 * (↑p : ℤ) - 2 ∧ (∀ (x : ZMod p), x ≠ 0 → RosnesHelmlingSpcFacets.t0 p m (x - 2) = RosnesHelmlingSpcFacets.t0 p m x - 2) ∧ RosnesHelmlingSpcFacets.IsSigma p m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m σ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ZMod p"
+      ],
+      "name": "RosnesHelmlingSpcFacets.isValidBlockClass_iff_not_mem_closure",
+      "statement": "∀ (p : ℕ) [inst : NeZero p], 3 ≤ p → ∀ (m : ZMod p → Bool) (σ : ZMod p), m 0 = false → RosnesHelmlingSpcFacets.IsSigma p m σ → (m σ = false → RosnesHelmlingSpcFacets.IsValidBlockClass p m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ) ∧ (m σ = true → (RosnesHelmlingSpcFacets.IsValidBlockClass p m σ ↔ σ.val ∉ AddSubmonoid.closure {a : ℕ | ∃ (i : ℕ), 1 ≤ i ∧ i < σ.val ∧ m ↑i = true ∧ a = σ.val - i}))",
+      "statement_sha256": "dec63a33717e791d0e725647ce008ba5ba2b1898a21233eac19bb554f8f73196",
+      "statement_typed": "∀ (p : ℕ) [inst : NeZero p], 3 ≤ p → ∀ (m : ZMod p → Bool) (σ : ZMod p), m 0 = false → RosnesHelmlingSpcFacets.IsSigma p m σ → (m σ = false → RosnesHelmlingSpcFacets.IsValidBlockClass p m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ) ∧ (m σ = true → (RosnesHelmlingSpcFacets.IsValidBlockClass p m σ ↔ σ.val ∉ AddSubmonoid.closure {a : ℕ | ∃ (i : ℕ), 1 ≤ i ∧ i < σ.val ∧ m (↑i : ZMod p) = true ∧ a = σ.val - i}))"
+    },
+    {
+      "name": "RosnesHelmlingSpcFacets.p11_length3_facet_not_symmetric",
+      "statement": "∃ (m : ZMod 11 → Bool) (σ : ZMod 11), (∀ (j : ZMod 11), m j = decide (j = 3 ∨ j = 4)) ∧ σ = 4 ∧ m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma 11 m σ ∧ ¬RosnesHelmlingSpcFacets.IsSymmetricBlockClass 11 m σ ∧ (∀ (c : Fin 3 → ZMod 11), ∑ i : Fin 3, c i = 0 → RosnesHelmlingSpcFacets.blockSlack 11 3 ⋯ m σ c ≤ 0) ∧ RosnesHelmlingSpcFacets.IsFacetDefiningAt 11 3 ⋯ m σ ∧ ¬RosnesHelmlingSpcFacets.IsValidBlockClass 11 m σ ∧ ∃ (c : Fin 4 → ZMod 11), c 0 = 10 ∧ c 1 = 10 ∧ c 2 = 10 ∧ c 3 = 3 ∧ ∑ i : Fin 4, c i = 0 ∧ RosnesHelmlingSpcFacets.blockSlack 11 4 ⋯ m σ c = 11",
+      "statement_sha256": "063d7decbd7770d47c286a6870311582426a09bc573d11320877dc608958c601"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ZMod p"
+      ],
+      "name": "RosnesHelmlingSpcFacets.reduced_lower_subset_counts",
+      "statement": "∀ (p : ℕ) [inst : NeZero p], 3 ≤ p → ∀ (s : ℕ), 1 ≤ s → s < p → ∀ (B : Finset ℕ), (∀ b ∈ B, 1 ≤ b ∧ b ≤ (s - 1) / 2) → (∀ (m : ZMod p → Bool), m 0 = false → RosnesHelmlingSpcFacets.IsSigma p m ↑s → m ↑s = true → (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) → (RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s ↔ s ∉ AddSubmonoid.closure ↑B ∧ (s % 2 = 0 → m ↑(s / 2) = false) ∧ ∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → m ↑j = true → j ∉ AddSubmonoid.closure ↑B)) ∧ (s ∈ AddSubmonoid.closure ↑B → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m ↑s ∧ m ↑s = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s } = 0 ∧ Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m ↑s ∧ m ↑s = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m ↑s } = 0) ∧ (s ∉ AddSubmonoid.closure ↑B → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m ↑s ∧ m ↑s = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s } = 2 ^ Nat.card { j : ℕ // 1 ≤ j ∧ j ≤ (s - 1) / 2 ∧ j ∉ AddSubmonoid.closure ↑B } ∧ (s % 2 = 1 ∧ B.card + Nat.card { j : ℕ // 1 ≤ j ∧ j ≤ (s - 1) / 2 ∧ j ∉ AddSubmonoid.closure ↑B } = (s - 1) / 2 → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m ↑s ∧ m ↑s = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m ↑s } = 1) ∧ (¬(s % 2 = 1 ∧ B.card + Nat.card { j : ℕ // 1 ≤ j ∧ j ≤ (s - 1) / 2 ∧ j ∉ AddSubmonoid.closure ↑B } = (s - 1) / 2) → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m ↑s ∧ m ↑s = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m ↑(s - j) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m ↑s ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m ↑s } = 0))",
+      "statement_sha256": "b8d2ec7f3e53611767f28d22d93ed8f7f3bea6de3fc1313d86fc613d0b06555d",
+      "statement_typed": "∀ (p : ℕ) [inst : NeZero p], 3 ≤ p → ∀ (s : ℕ), 1 ≤ s → s < p → ∀ (B : Finset ℕ), (∀ b ∈ B, 1 ≤ b ∧ b ≤ (s - 1) / 2) → (∀ (m : ZMod p → Bool), m 0 = false → RosnesHelmlingSpcFacets.IsSigma p m (↑s : ZMod p) → m (↑s : ZMod p) = true → (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m (↑(s - j) : ZMod p) = true ↔ j ∈ B)) → (RosnesHelmlingSpcFacets.IsValidBlockClass p m (↑s : ZMod p) ↔ s ∉ AddSubmonoid.closure (↑B : Set ℕ) ∧ (s % 2 = 0 → m (↑(s / 2) : ZMod p) = false) ∧ ∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → m (↑j : ZMod p) = true → j ∉ AddSubmonoid.closure (↑B : Set ℕ))) ∧ (s ∈ AddSubmonoid.closure (↑B : Set ℕ) → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m (↑s : ZMod p) ∧ m (↑s : ZMod p) = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m (↑(s - j) : ZMod p) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m (↑s : ZMod p) } = 0 ∧ Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m (↑s : ZMod p) ∧ m (↑s : ZMod p) = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m (↑(s - j) : ZMod p) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m (↑s : ZMod p) ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m (↑s : ZMod p) } = 0) ∧ (s ∉ AddSubmonoid.closure (↑B : Set ℕ) → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m (↑s : ZMod p) ∧ m (↑s : ZMod p) = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m (↑(s - j) : ZMod p) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m (↑s : ZMod p) } = 2 ^ Nat.card { j : ℕ // 1 ≤ j ∧ j ≤ (s - 1) / 2 ∧ j ∉ AddSubmonoid.closure (↑B : Set ℕ) } ∧ (s % 2 = 1 ∧ B.card + Nat.card { j : ℕ // 1 ≤ j ∧ j ≤ (s - 1) / 2 ∧ j ∉ AddSubmonoid.closure (↑B : Set ℕ) } = (s - 1) / 2 → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m (↑s : ZMod p) ∧ m (↑s : ZMod p) = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m (↑(s - j) : ZMod p) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m (↑s : ZMod p) ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m (↑s : ZMod p) } = 1) ∧ (¬(s % 2 = 1 ∧ B.card + Nat.card { j : ℕ // 1 ≤ j ∧ j ≤ (s - 1) / 2 ∧ j ∉ AddSubmonoid.closure (↑B : Set ℕ) } = (s - 1) / 2) → Nat.card { m : ZMod p → Bool // m 0 = false ∧ RosnesHelmlingSpcFacets.IsSigma p m (↑s : ZMod p) ∧ m (↑s : ZMod p) = true ∧ (∀ (j : ℕ), 1 ≤ j → j ≤ (s - 1) / 2 → (m (↑(s - j) : ZMod p) = true ↔ j ∈ B)) ∧ RosnesHelmlingSpcFacets.IsValidBlockClass p m (↑s : ZMod p) ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m (↑s : ZMod p) } = 0))"
+    },
+    {
+      "name": "RosnesHelmlingSpcFacets.rosnes_helmling_facet_iff_symmetric",
+      "statement": "∀ (p : ℕ) [inst : Fact (Nat.Prime p)], 3 ≤ p → ∀ (d : ℕ) (hd : 3 ≤ d) (m : ZMod p → Bool) (σ : ZMod p), RosnesHelmlingSpcFacets.IsSigma p m σ → RosnesHelmlingSpcFacets.IsValidBlockClass p m σ → (RosnesHelmlingSpcFacets.IsFacetDefiningAt p d ⋯ m σ ↔ RosnesHelmlingSpcFacets.IsSymmetricBlockClass p m σ)",
+      "statement_sha256": "2d088c1a4532e4fcd2846ddb4f826b1d0b199066e1c4ad9a67ddedd860342c78"
+    },
+    {
+      "name": "RosnesHelmlingSpcFacets.valid_and_symmetric_counts_le_19",
+      "statement": "(Nat.card { m : ZMod 3 → Bool // ∃ (σ : ZMod 3), RosnesHelmlingSpcFacets.IsSigma 3 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 3 m σ } = 3 ∧ Nat.card { m : ZMod 3 → Bool // ∃ (σ : ZMod 3), RosnesHelmlingSpcFacets.IsSigma 3 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 3 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 3 m σ } = 2) ∧ (Nat.card { m : ZMod 5 → Bool // ∃ (σ : ZMod 5), RosnesHelmlingSpcFacets.IsSigma 5 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 5 m σ } = 7 ∧ Nat.card { m : ZMod 5 → Bool // ∃ (σ : ZMod 5), RosnesHelmlingSpcFacets.IsSigma 5 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 5 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 5 m σ } = 3) ∧ (Nat.card { m : ZMod 7 → Bool // ∃ (σ : ZMod 7), RosnesHelmlingSpcFacets.IsSigma 7 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 7 m σ } = 17 ∧ Nat.card { m : ZMod 7 → Bool // ∃ (σ : ZMod 7), RosnesHelmlingSpcFacets.IsSigma 7 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 7 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 7 m σ } = 5) ∧ (Nat.card { m : ZMod 11 → Bool // ∃ (σ : ZMod 11), RosnesHelmlingSpcFacets.IsSigma 11 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 11 m σ } = 109 ∧ Nat.card { m : ZMod 11 → Bool // ∃ (σ : ZMod 11), RosnesHelmlingSpcFacets.IsSigma 11 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 11 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 11 m σ } = 11) ∧ (Nat.card { m : ZMod 13 → Bool // ∃ (σ : ZMod 13), RosnesHelmlingSpcFacets.IsSigma 13 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 13 m σ } = 261 ∧ Nat.card { m : ZMod 13 → Bool // ∃ (σ : ZMod 13), RosnesHelmlingSpcFacets.IsSigma 13 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 13 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 13 m σ } = 17) ∧ (Nat.card { m : ZMod 17 → Bool // ∃ (σ : ZMod 17), RosnesHelmlingSpcFacets.IsSigma 17 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 17 m σ } = 1621 ∧ Nat.card { m : ZMod 17 → Bool // ∃ (σ : ZMod 17), RosnesHelmlingSpcFacets.IsSigma 17 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 17 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 17 m σ } = 32) ∧ Nat.card { m : ZMod 19 → Bool // ∃ (σ : ZMod 19), RosnesHelmlingSpcFacets.IsSigma 19 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 19 m σ } = 4085 ∧ Nat.card { m : ZMod 19 → Bool // ∃ (σ : ZMod 19), RosnesHelmlingSpcFacets.IsSigma 19 m σ ∧ RosnesHelmlingSpcFacets.IsValidBlockClass 19 m σ ∧ RosnesHelmlingSpcFacets.IsSymmetricBlockClass 19 m σ } = 47",
+      "statement_sha256": "9793bd5bd9faefd4e58b7b5f44b40be3fba2ff960b46540dc6dacbc4689a428f"
+    }
+  ]
+}
