@@ -4,117 +4,25 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "source_sha256": "683ab5575b2e8af336585e2e4b2d56f9ef0eb840ab586989f79727f1167d3a0f",
+      "source_sha256": "e88ae9e4f0f8fac6bfe580e7b1ef7b9d3235307be8372c0e4daaefeb7a180e03",
       "source_lines": 38,
-      "reader_sha256": "2e74cd409b300d0fa6d70e0badf5a9b5f5bf1edee1e760f511eafbd5b54b699c",
+      "reader_sha256": "2cbf6c02229a5f9e6ee90e1586e351a658c72113d1f8ccfdfc85219caf6726f8",
       "reader_lines": 43,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "CITATION.cff",
-      "source_sha256": "dc54b06e4d8e6fd3bdc10a13e403c74a5b74e90470d44ed0850f4e06a1cb245d",
+      "source_sha256": "8e46508ea5e407b0f14ad705bc8dcf58f592479e1e3b537698e38ff87c46a799",
       "source_lines": 30,
-      "reader_sha256": "7ca3bc8043887b829f9023adf0e6cea959e1225b531dd585d088c88b487e9aa6",
+      "reader_sha256": "869a676421d8cbe8321649ba7e3bbcf304588a2bb7a7af83c24ba3627fddf18f",
       "reader_lines": 29,
       "summary": "standalone reader metadata export"
     },
     {
-      "path": "Challenge.lean",
-      "source_sha256": "f705ffeb287fc0ec8f06035865c3d66ba2b0d9f1c913f84cb8dd29518743dbab",
-      "source_lines": 302,
-      "reader_sha256": "f705ffeb287fc0ec8f06035865c3d66ba2b0d9f1c913f84cb8dd29518743dbab",
-      "reader_lines": 302,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "b0944fa927eea4b7d51eacd40c6a2c947e6f11f69f804c8dddde4cf46d97b9c0",
-      "dossier_code_sha256": "0931696111dfa2053e28bb6bc5b60e35be2c9a0808c29eb09c1e3395a80f6b4b",
-      "dossier_doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ],
-        [
-          46,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          75,
-          false,
-          "decl_doc"
-        ],
-        [
-          117,
-          false,
-          "decl_doc"
-        ],
-        [
-          140,
-          false,
-          "decl_doc"
-        ]
-      ]
-    },
-    {
       "path": "README.md",
-      "source_sha256": "63cab8d63efb115bcae29e67c44ed59fcd189ee83208622714649536eccf1222",
+      "source_sha256": "a2768ff5df82d400ba7b51d2addc6a62606086933b42eb6ae271a556ef1b95bb",
       "source_lines": 67,
-      "reader_sha256": "1dbf4eb427f3fd572b87b7ede72b02152ee37e89953edc767a13293b22ee0266",
+      "reader_sha256": "2ff1cf9118d68ade62406172263e500e37d545fb0c22afbd905dff0569af0e82",
       "reader_lines": 69,
       "summary": "reader checksum note added"
     },
@@ -160,43 +68,6 @@
         ],
         [
           607,
-          false,
-          "decl_doc"
-        ]
-      ]
-    },
-    {
-      "path": "RosnesHelmlingSpcFacets/Census.lean",
-      "source_sha256": "4d2dcdfc06043c40ea822c4df1b681bc19eaa8416fd2c236802e518fe1a48ce7",
-      "source_lines": 1541,
-      "reader_sha256": "4d2dcdfc06043c40ea822c4df1b681bc19eaa8416fd2c236802e518fe1a48ce7",
-      "reader_lines": 1541,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
-      "dossier_sha256": "62a2e06735f12fbb9878c1695f4d303e3d996cf9d171eb7dbdf845845b4736c9",
-      "dossier_code_sha256": "826c94470c63ba7e4dca05f8714867899eaaa1018e75be964819c41e0c625043",
-      "dossier_doc_slots": [
-        [
-          19,
-          false,
-          "mod_doc"
-        ],
-        [
-          159,
-          false,
-          "decl_doc"
-        ],
-        [
-          630,
-          false,
-          "decl_doc"
-        ],
-        [
-          949,
-          false,
-          "mod_doc"
-        ],
-        [
-          1400,
           false,
           "decl_doc"
         ]
@@ -380,9 +251,9 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "f6630afc4bd20f04323a38183a33c27984810a1f74ddc55a2bad072be9bf0c33",
+      "source_sha256": "466134b5a737ef3edc61cbec83edceaee96d6f465982cd6b82492b57eb287670",
       "source_lines": 122,
-      "reader_sha256": "0bebbd44d3f0c0fc0050c3f8096cf8b55e8c257f7aa96afca2e1832623e4ccaf",
+      "reader_sha256": "5e5138c05f803b963aaacb2850f7c9921bc62a2c576cf9ad79929da295715d19",
       "reader_lines": 122,
       "summary": "standalone reader metadata export"
     }

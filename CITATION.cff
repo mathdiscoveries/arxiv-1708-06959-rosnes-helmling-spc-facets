@@ -22,8 +22,8 @@ abstract: >-
   compared theorems (canonical rank biconditional, length-3 counterexample,
   additive-monoid validity
   correspondence, reduced lower-subset counts, exact prime census for
-  3 <= p <= 19, and Case B alternating-mask characterization; 37 explicitly
-  listed Verify.lean axiom queries) with zero sorry in Solution.lean and the
+  3 <= p <= 19, and Case B alternating-mask characterization; all 6 included
+  among 37 explicitly listed Verify.lean axiom queries) with zero sorry in Solution.lean and the
   proved library, zero native_decide, and standard axioms {propext,
   Classical.choice, Quot.sound} only. Generated and checked
   by AI systems. No human mathematician has yet refereed the proof.
