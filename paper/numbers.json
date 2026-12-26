@@ -1,0 +1,834 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "table3_valid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table3_unique_valid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "table3_unique_sym",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "lemma7_census",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "case_b_is_alternating",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "reduced_census_matches_dp",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "prop4_relabel",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p3_d3_ranks",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p3_both_valid",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p5_all_valid_counts",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "p5_all_sym_same_facet_rank",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m11_nonsym",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m11_invalid_all_len",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m11_d3_facet_rank",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m11_viol_codeword",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m11_viol_slack_11",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m11_missing_partner",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m11_printed_tables",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m11_printed_pairs_tight",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m11_printed_pairs_rank",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "case_b_sigma_minus_two",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "p_counter",
+      "note": "input_param: prime p = 11 for the length-3 vs length-4 validity example",
+      "raw": "11"
+    },
+    {
+      "key": "p_max_enum",
+      "note": "input_param: largest odd prime of the Table III range",
+      "raw": "19"
+    },
+    {
+      "key": "rk_dmax",
+      "note": "input_param: largest length d in the rank audit",
+      "raw": "6"
+    },
+    {
+      "key": "rk_pmax_d3",
+      "note": "input_param: largest p audited at d = 3",
+      "raw": "13"
+    },
+    {
+      "key": "rk_pmax_d4",
+      "note": "input_param: largest p audited at d = 4",
+      "raw": "11"
+    },
+    {
+      "key": "rk_pmax_d5",
+      "note": "input_param: largest p audited at d = 5",
+      "raw": "7"
+    },
+    {
+      "key": "rk_pmax_d6",
+      "note": "input_param: largest p audited at d = 6",
+      "raw": "5"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "m11_d3_codewords": {
+      "auxiliary": false,
+      "key": "m11_d3_codewords",
+      "note": "All SPC codewords p^2 = 121 at p = 11, d = 3",
+      "ratio": null,
+      "raw": "121",
+      "tex": "121",
+      "word": "one hundred twenty-one"
+    },
+    "m11_d3_rank": {
+      "auxiliary": false,
+      "key": "m11_d3_rank",
+      "note": "Exact tight-difference rank 29 = 3(11-1)-1 at d = 3",
+      "ratio": null,
+      "raw": "29",
+      "tex": "29",
+      "word": "twenty-nine"
+    },
+    "m11_d3_tight": {
+      "auxiliary": false,
+      "key": "m11_d3_tight",
+      "note": "Tight codewords at p = 11, d = 3",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "m11_d4_slack": {
+      "auxiliary": false,
+      "key": "m11_d4_slack",
+      "note": "Positive slack on (10,10,10,3) at d = 4",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "m11_sigma": {
+      "auxiliary": false,
+      "key": "m11_sigma",
+      "note": "Maximizer sigma of the p = 11 mask",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "m11_tmax": {
+      "auxiliary": false,
+      "key": "m11_tmax",
+      "note": "Peak weight t0(sigma) = 15",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "odd_prime_count": {
+      "auxiliary": false,
+      "key": "odd_prime_count",
+      "note": "Count of odd primes checked in the Table III range",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "p3_nonsym_rank": {
+      "auxiliary": false,
+      "key": "p3_nonsym_rank",
+      "note": "Tight-difference rank, mask B",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "p3_nonsym_tight": {
+      "auxiliary": false,
+      "key": "p3_nonsym_tight",
+      "note": "Tight codewords, mask B, p=3, d=3",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "p3_sym_rank": {
+      "auxiliary": false,
+      "key": "p3_sym_rank",
+      "note": "Tight-difference rank, mask A",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "p3_sym_tight": {
+      "auxiliary": false,
+      "key": "p3_sym_tight",
+      "note": "Tight codewords, mask A, p=3, d=3",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "p5_max_nonsym_rank": {
+      "auxiliary": false,
+      "key": "p5_max_nonsym_rank",
+      "note": "Largest rank among valid non-symmetric masks, p=5, d=3",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "p5_valid_nonsym_cnt": {
+      "auxiliary": false,
+      "key": "p5_valid_nonsym_cnt",
+      "note": "Valid non-symmetric masks at p = 5",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "p5_valid_sym_cnt": {
+      "auxiliary": false,
+      "key": "p5_valid_sym_cnt",
+      "note": "Raw valid symmetric masks at p = 5",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "p_counter": {
+      "auxiliary": false,
+      "key": "p_counter",
+      "note": "input_param: prime p = 11 for the length-3 vs length-4 validity example",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "p_max_enum": {
+      "auxiliary": false,
+      "key": "p_max_enum",
+      "note": "input_param: largest odd prime of the Table III range",
+      "ratio": null,
+      "raw": "19",
+      "tex": "19",
+      "word": "nineteen"
+    },
+    "red_subsets_max": {
+      "auxiliary": false,
+      "key": "red_subsets_max",
+      "note": "Largest number of lower subsets B for one peak s <= 18",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "red_subsets_total": {
+      "auxiliary": false,
+      "key": "red_subsets_total",
+      "note": "Lower subsets B over all peaks s = 1..18",
+      "ratio": null,
+      "raw": "1022",
+      "tex": "1022",
+      "word": "one thousand twenty-two"
+    },
+    "rk_classes": {
+      "auxiliary": false,
+      "key": "rk_classes",
+      "note": "Valid (p, d, m) instances checked in the rank audit",
+      "ratio": null,
+      "raw": "570",
+      "tex": "570",
+      "word": "five hundred seventy"
+    },
+    "rk_dmax": {
+      "auxiliary": false,
+      "key": "rk_dmax",
+      "note": "input_param: largest length d in the rank audit",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "rk_nonsym": {
+      "auxiliary": false,
+      "key": "rk_nonsym",
+      "note": "Non-symmetric instances, all below facet rank",
+      "ratio": null,
+      "raw": "496",
+      "tex": "496",
+      "word": "four hundred ninety-six"
+    },
+    "rk_pairs": {
+      "auxiliary": false,
+      "key": "rk_pairs",
+      "note": "Number of (p, d) pairs in the exhaustive rank audit",
+      "ratio": null,
+      "raw": "14",
+      "tex": "14",
+      "word": "fourteen"
+    },
+    "rk_pmax_d3": {
+      "auxiliary": false,
+      "key": "rk_pmax_d3",
+      "note": "input_param: largest p audited at d = 3",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "rk_pmax_d4": {
+      "auxiliary": false,
+      "key": "rk_pmax_d4",
+      "note": "input_param: largest p audited at d = 4",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "rk_pmax_d5": {
+      "auxiliary": false,
+      "key": "rk_pmax_d5",
+      "note": "input_param: largest p audited at d = 5",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "rk_pmax_d6": {
+      "auxiliary": false,
+      "key": "rk_pmax_d6",
+      "note": "input_param: largest p audited at d = 6",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "rk_sym": {
+      "auxiliary": false,
+      "key": "rk_sym",
+      "note": "Symmetric instances, all at facet rank",
+      "ratio": null,
+      "raw": "74",
+      "tex": "74",
+      "word": "seventy-four"
+    },
+    "t3_all_val_p11": {
+      "auxiliary": false,
+      "key": "t3_all_val_p11",
+      "note": "All valid basic classes (Table III) at p=11",
+      "ratio": null,
+      "raw": "109",
+      "tex": "109",
+      "word": "one hundred nine"
+    },
+    "t3_all_val_p13": {
+      "auxiliary": false,
+      "key": "t3_all_val_p13",
+      "note": "All valid basic classes (Table III) at p=13",
+      "ratio": null,
+      "raw": "261",
+      "tex": "261",
+      "word": "two hundred sixty-one"
+    },
+    "t3_all_val_p17": {
+      "auxiliary": false,
+      "key": "t3_all_val_p17",
+      "note": "All valid basic classes (Table III) at p=17",
+      "ratio": null,
+      "raw": "1621",
+      "tex": "1621",
+      "word": "one thousand six hundred twenty-one"
+    },
+    "t3_all_val_p19": {
+      "auxiliary": false,
+      "key": "t3_all_val_p19",
+      "note": "All valid basic classes (Table III) at p=19",
+      "ratio": null,
+      "raw": "4085",
+      "tex": "4085",
+      "word": "four thousand eighty-five"
+    },
+    "t3_all_val_p3": {
+      "auxiliary": false,
+      "key": "t3_all_val_p3",
+      "note": "All valid basic classes (Table III) at p=3",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "t3_all_val_p5": {
+      "auxiliary": false,
+      "key": "t3_all_val_p5",
+      "note": "All valid basic classes (Table III) at p=5",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "t3_all_val_p7": {
+      "auxiliary": false,
+      "key": "t3_all_val_p7",
+      "note": "All valid basic classes (Table III) at p=7",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "t3_casea_p11": {
+      "auxiliary": false,
+      "key": "t3_casea_p11",
+      "note": "Valid symmetric classes in Case A at p=11",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "t3_casea_p13": {
+      "auxiliary": false,
+      "key": "t3_casea_p13",
+      "note": "Valid symmetric classes in Case A at p=13",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "t3_casea_p17": {
+      "auxiliary": false,
+      "key": "t3_casea_p17",
+      "note": "Valid symmetric classes in Case A at p=17",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "t3_casea_p19": {
+      "auxiliary": false,
+      "key": "t3_casea_p19",
+      "note": "Valid symmetric classes in Case A at p=19",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "t3_casea_p3": {
+      "auxiliary": false,
+      "key": "t3_casea_p3",
+      "note": "Valid symmetric classes in Case A at p=3",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "t3_casea_p5": {
+      "auxiliary": false,
+      "key": "t3_casea_p5",
+      "note": "Valid symmetric classes in Case A at p=5",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "t3_casea_p7": {
+      "auxiliary": false,
+      "key": "t3_casea_p7",
+      "note": "Valid symmetric classes in Case A at p=7",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "t3_caseb_p11": {
+      "auxiliary": false,
+      "key": "t3_caseb_p11",
+      "note": "Valid symmetric classes in Case B at p=11",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "t3_caseb_p13": {
+      "auxiliary": false,
+      "key": "t3_caseb_p13",
+      "note": "Valid symmetric classes in Case B at p=13",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "t3_caseb_p17": {
+      "auxiliary": false,
+      "key": "t3_caseb_p17",
+      "note": "Valid symmetric classes in Case B at p=17",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "t3_caseb_p19": {
+      "auxiliary": false,
+      "key": "t3_caseb_p19",
+      "note": "Valid symmetric classes in Case B at p=19",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "t3_caseb_p3": {
+      "auxiliary": false,
+      "key": "t3_caseb_p3",
+      "note": "Valid symmetric classes in Case B at p=3",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "t3_caseb_p5": {
+      "auxiliary": false,
+      "key": "t3_caseb_p5",
+      "note": "Valid symmetric classes in Case B at p=5",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "t3_caseb_p7": {
+      "auxiliary": false,
+      "key": "t3_caseb_p7",
+      "note": "Valid symmetric classes in Case B at p=7",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "t3_raw_sym_p11": {
+      "auxiliary": false,
+      "key": "t3_raw_sym_p11",
+      "note": "Raw valid symmetric classes at p=11",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "t3_raw_sym_p13": {
+      "auxiliary": false,
+      "key": "t3_raw_sym_p13",
+      "note": "Raw valid symmetric classes at p=13",
+      "ratio": null,
+      "raw": "17",
+      "tex": "17",
+      "word": "seventeen"
+    },
+    "t3_raw_sym_p17": {
+      "auxiliary": false,
+      "key": "t3_raw_sym_p17",
+      "note": "Raw valid symmetric classes at p=17",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "t3_raw_sym_p19": {
+      "auxiliary": false,
+      "key": "t3_raw_sym_p19",
+      "note": "Raw valid symmetric classes at p=19",
+      "ratio": null,
+      "raw": "47",
+      "tex": "47",
+      "word": "forty-seven"
+    },
+    "t3_raw_sym_p3": {
+      "auxiliary": false,
+      "key": "t3_raw_sym_p3",
+      "note": "Raw valid symmetric classes at p=3",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "t3_raw_sym_p5": {
+      "auxiliary": false,
+      "key": "t3_raw_sym_p5",
+      "note": "Raw valid symmetric classes at p=5",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "t3_raw_sym_p7": {
+      "auxiliary": false,
+      "key": "t3_raw_sym_p7",
+      "note": "Raw valid symmetric classes at p=7",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "t3_sym_tot_p11": {
+      "auxiliary": false,
+      "key": "t3_sym_tot_p11",
+      "note": "Symmetric candidates 2^((p-1)/2) at p=11",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "t3_sym_tot_p13": {
+      "auxiliary": false,
+      "key": "t3_sym_tot_p13",
+      "note": "Symmetric candidates 2^((p-1)/2) at p=13",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "t3_sym_tot_p17": {
+      "auxiliary": false,
+      "key": "t3_sym_tot_p17",
+      "note": "Symmetric candidates 2^((p-1)/2) at p=17",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "t3_sym_tot_p19": {
+      "auxiliary": false,
+      "key": "t3_sym_tot_p19",
+      "note": "Symmetric candidates 2^((p-1)/2) at p=19",
+      "ratio": null,
+      "raw": "512",
+      "tex": "512",
+      "word": "five hundred twelve"
+    },
+    "t3_sym_tot_p3": {
+      "auxiliary": false,
+      "key": "t3_sym_tot_p3",
+      "note": "Symmetric candidates 2^((p-1)/2) at p=3",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "t3_sym_tot_p5": {
+      "auxiliary": false,
+      "key": "t3_sym_tot_p5",
+      "note": "Symmetric candidates 2^((p-1)/2) at p=5",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "t3_sym_tot_p7": {
+      "auxiliary": false,
+      "key": "t3_sym_tot_p7",
+      "note": "Symmetric candidates 2^((p-1)/2) at p=7",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "t3_uniq_sym_p11": {
+      "auxiliary": false,
+      "key": "t3_uniq_sym_p11",
+      "note": "Unique valid symmetric classes (Table III) at p=11",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "t3_uniq_sym_p13": {
+      "auxiliary": false,
+      "key": "t3_uniq_sym_p13",
+      "note": "Unique valid symmetric classes (Table III) at p=13",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "t3_uniq_sym_p17": {
+      "auxiliary": false,
+      "key": "t3_uniq_sym_p17",
+      "note": "Unique valid symmetric classes (Table III) at p=17",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "t3_uniq_sym_p19": {
+      "auxiliary": false,
+      "key": "t3_uniq_sym_p19",
+      "note": "Unique valid symmetric classes (Table III) at p=19",
+      "ratio": null,
+      "raw": "46",
+      "tex": "46",
+      "word": "forty-six"
+    },
+    "t3_uniq_sym_p3": {
+      "auxiliary": false,
+      "key": "t3_uniq_sym_p3",
+      "note": "Unique valid symmetric classes (Table III) at p=3",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "t3_uniq_sym_p5": {
+      "auxiliary": false,
+      "key": "t3_uniq_sym_p5",
+      "note": "Unique valid symmetric classes (Table III) at p=5",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "t3_uniq_sym_p7": {
+      "auxiliary": false,
+      "key": "t3_uniq_sym_p7",
+      "note": "Unique valid symmetric classes (Table III) at p=7",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "t3_uniq_val_p11": {
+      "auxiliary": false,
+      "key": "t3_uniq_val_p11",
+      "note": "Unique valid classes (Table III) at p=11",
+      "ratio": null,
+      "raw": "108",
+      "tex": "108",
+      "word": "one hundred eight"
+    },
+    "t3_uniq_val_p13": {
+      "auxiliary": false,
+      "key": "t3_uniq_val_p13",
+      "note": "Unique valid classes (Table III) at p=13",
+      "ratio": null,
+      "raw": "260",
+      "tex": "260",
+      "word": "two hundred sixty"
+    },
+    "t3_uniq_val_p17": {
+      "auxiliary": false,
+      "key": "t3_uniq_val_p17",
+      "note": "Unique valid classes (Table III) at p=17",
+      "ratio": null,
+      "raw": "1620",
+      "tex": "1620",
+      "word": "one thousand six hundred twenty"
+    },
+    "t3_uniq_val_p19": {
+      "auxiliary": false,
+      "key": "t3_uniq_val_p19",
+      "note": "Unique valid classes (Table III) at p=19",
+      "ratio": null,
+      "raw": "4084",
+      "tex": "4084",
+      "word": "four thousand eighty-four"
+    },
+    "t3_uniq_val_p3": {
+      "auxiliary": false,
+      "key": "t3_uniq_val_p3",
+      "note": "Unique valid classes (Table III) at p=3",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "t3_uniq_val_p5": {
+      "auxiliary": false,
+      "key": "t3_uniq_val_p5",
+      "note": "Unique valid classes (Table III) at p=5",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "t3_uniq_val_p7": {
+      "auxiliary": false,
+      "key": "t3_uniq_val_p7",
+      "note": "Unique valid classes (Table III) at p=7",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    }
+  }
+}
