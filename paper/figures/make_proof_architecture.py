@@ -72,7 +72,7 @@ def main() -> None:
             '• finrank W = d(p-1)-1',
             '  ⇔ NormalUnique',
             '• p ≥ 3 odd prime',
-            '• d ≥ 3, all-length valid',
+            '• length d ≥ 3',
         ],
         NAVY, NAVY,
     )
@@ -82,6 +82,7 @@ def main() -> None:
         '2. Forward (⇒)',
         [
             'facet_imp_symmetric',
+            '• all-length valid',
             '• non-sym ⇒ strict gap',
             '• concat len (2d-1)',
             '  word contradicts valid',
@@ -96,6 +97,7 @@ def main() -> None:
         '3. Reverse (⇐)',
         [
             'cyclic_weights + rigidity',
+            '• all-length valid',
             '• sum f(a) = p·t₀(σ)',
             '• Case A: ∃a≠0, f(a)=p',
             '• Case B: ∀x≠0, f(x)=2p',

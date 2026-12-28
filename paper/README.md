@@ -4,8 +4,8 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 | Program | What it does | Named in | Time |
 | --- | --- | --- | --- |
-| `paper/compute.py` | Hermetic exact computation for Rosnes-Helmling Conjecture 1. | Sections 4, 6 | 3 s |
-| `paper/figures/make_cycle_rigidity.py` | Generate cycle_rigidity.png (prime-field tight cycle & p=11 length-3 vs length-4 caveat). | not named in the text | 2 s |
+| `paper/compute.py` | Hermetic exact computation for Rosnes-Helmling Conjecture 1. | Sections 4, 6 | 5 s |
+| `paper/figures/make_cycle_rigidity.py` | Generate cycle_rigidity.png (prime-field tight cycle & p=11 length-3 vs length-4 caveat). | not named in the text | 1 s |
 | `paper/figures/make_hero_spc_facets.py` | Generate hero_spc_facets.png (two-panel compact hero for Rosnes-Helmling Conjecture 1). | not named in the text | 1 s |
 | `paper/figures/make_proof_architecture.py` | Generate proof_architecture.png (two-direction proof architecture & Lean trust boundary). | not named in the text | 1 s |
 | `paper/ouropen_emit.py` | Zero-dependency value emitter for hermetic `compute.py` scripts. | not named in the text | used by `compute.py` |
@@ -19,7 +19,7 @@ The paper's list of its claims ties no statement to a program.
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
 They need Python 3 and matplotlib, numpy.
 
-These files belong to the edition 2026-12-21-v4 of the paper.
+These files belong to the edition 2026-12-28-v5 of the paper.
 
 ## Checksums
 

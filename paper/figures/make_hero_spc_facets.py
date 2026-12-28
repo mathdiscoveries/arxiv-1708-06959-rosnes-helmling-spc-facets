@@ -87,7 +87,7 @@ def main() -> None:
         'p=3\nnonsym',
         f"p=5\nsym ({len(data['p5_sym'])})",
         'p=5\nnonsym',
-        f"p={m11['p']} m{m11['p']}\nd=3 only",
+        f"p={m11['p']}\n$m_{{11}}$*",
     ]
     ratios = [
         p3_sym_rk / float(p3_tgt),
@@ -100,29 +100,30 @@ def main() -> None:
         f'{p3_sym_rk}/{p3_tgt}',
         f'{p3_ns_rk}/{p3_tgt}',
         f'{p5_sym_rk}/{p5_tgt}',
-        f'{p5_ns_max}/{p5_tgt}',
-        f'{m11_rk}/{m11_tgt}*',
+        f'max {p5_ns_max}/{p5_tgt}',
+        f'{m11_rk}/{m11_tgt}',
     ]
     cols = [TEAL, SLATE, TEAL, SLATE, CRIMSON]
 
-    xb = np.arange(len(labels))
+    xb = np.array([0, 1, 2, 3.15, 4.42])
     ax2.axhline(1.0, color=NAVY, ls='--', lw=0.9, zorder=2)
     bars = ax2.bar(xb, ratios, width=0.55, color=cols, zorder=3)
     for xi, rval, txt, c in zip(xb, ratios, raw_txt, cols):
         ax2.text(xi, rval + 0.04, txt, ha='center', va='bottom',
                  fontsize=6.3, fontweight='bold', color=c)
 
-    ax2.text(3.98, 0.45, f'*Invalid at d=4\n(slack = +{m11_sl})', ha='center', va='center',
+    ax2.text(5.65, 0.50, f'*Invalid at d=4\n(slack = +{m11_sl})', ha='center', va='center',
              fontsize=5.8, color=CRIMSON, fontweight='bold',
              bbox=dict(boxstyle='round,pad=0.22', facecolor='#FEF2F2', edgecolor=CRIMSON, lw=0.7))
 
+    ax2.set_xlim(-0.5, 6.43)
     ax2.set_xticks(xb)
     ax2.set_xticklabels(labels, fontsize=6.0)
     ax2.set_ylim(0, 1.24)
     ax2.set_yticks([0.0, 0.5, 1.0])
     ax2.set_yticklabels(['0%', '50%', '100%\n(facet)'], fontsize=6.3)
     ax2.set_ylabel('Rank / facet target', fontsize=6.9, labelpad=2)
-    ax2.set_title('B. Facet rank attainment and all-length caveat',
+    ax2.set_title('B. Rank at d=3 (p=3, 5 valid at all lengths)',
                   fontsize=7.6, fontweight='bold', color=NAVY, pad=5)
     ax2.grid(axis='y', color=GRID_COL, lw=0.6, zorder=0)
     ax2.spines['top'].set_visible(False)
