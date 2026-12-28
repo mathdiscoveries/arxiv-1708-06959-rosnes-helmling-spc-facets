@@ -347,7 +347,7 @@ def main() -> None:
         t0_vec(p, alternating(p))[(2 * j) % p] == 2 * j
         for p in ODD_PRIMES for j in range(p)))
 
-    # 3. Exhaustive tight-rank audit of Theorem 1.
+    # 3. Exhaustive audit of the rank-symmetry equivalence on RANK_AUDIT.
     audit = rank_audit(rows)
     n_sym = sum(a['sym'] for a in audit)
     n_nonsym = sum(a['nonsym'] for a in audit)
