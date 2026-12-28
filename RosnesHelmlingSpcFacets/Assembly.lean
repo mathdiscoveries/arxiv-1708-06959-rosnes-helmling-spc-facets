@@ -652,8 +652,9 @@ theorem cycle_rigidity
     ∃ γ : ℝ, ∀ x : ZMod p, v x = γ * (t0 p m x : ℝ) := by
   exact cycle_unique m hm a ha hedge v hv.1 hv.2
 
-/-- Dual normal-uniqueness characterization of `IsFacetDefiningAt` at length `n + 1 ≥ 3`:
-requires only `m 0 = false` and `IsSigma p m σ` (not all-length validity). -/
+/-- Sufficient direction of the dual normal-uniqueness characterization of `IsFacetDefiningAt`
+at length `n + 1 ≥ 3` for primes `p ≥ 3`. The equivalence is `dimension_iff`.
+With `m 0 = false` and `IsSigma p m σ`, this direction needs no all-length validity assumption. -/
 theorem isFacetDefiningAt_of_normal_unique
     {p n : ℕ} [Fact (Nat.Prime p)] (hp : 3 ≤ p) (hn : 2 ≤ n)
     {m : ZMod p → Bool} {σ : ZMod p}

@@ -30,7 +30,7 @@ for `m(j) = decide (j = 3 ∨ j = 4)` and `σ = 4`,
 
 namespace RosnesHelmlingSpcFacets
 
-/-- The `p = 11` non-symmetric mask `m(3) = m(4) = true` (`σ = 4`). -/
+/-- The `p = 11` non-symmetric mask supported exactly on `{3, 4}` (`σ = 4`). -/
 def m11Mask (j : ZMod 11) : Bool :=
   decide (j = (3 : ZMod 11) ∨ j = (4 : ZMod 11))
 
@@ -121,7 +121,7 @@ private lemma p11_pair_nat {x y : ℕ} (hx : x < 11) (hy : y < 11) :
   have h2 := List.all_eq_true.mp h1 y (List.mem_range.mpr hy)
   exact of_decide_eq_true h2
 
-/-- At `p = 11`, `m(3) = m(4) = true` (`σ = 4`) has nonpositive slack on every length-3 SPC
+/-- At `p = 11`, the mask supported exactly on `{3, 4}` (`σ = 4`) has nonpositive slack on every length-3 SPC
 codeword (eliminating the third coordinate by parity across all `121` pairs in `(ZMod 11)²`). -/
 theorem p11_d3_valid :
     ∀ c : Fin 3 → ZMod 11, (∑ i : Fin 3, c i) = 0 →
@@ -156,7 +156,7 @@ theorem p11_d3_valid :
       tBlock_zero_eq 11 m11Mask m11Mask_zero, t0_m11Mask_eq, hneg]
   exact p11_pair_nat hx hy
 
-/-- At `p = 11`, `m(3) = m(4) = true` (`σ = 4`) attains exact tight-difference rank
+/-- At `p = 11`, the mask supported exactly on `{3, 4}` (`σ = 4`) attains exact tight-difference rank
 `29 = 3(11 - 1) - 1` at `d = 3`, proved by `isFacetDefiningAt_of_normal_unique` and linear
 elimination over `ℝ` on `29` explicit tight codewords. -/
 theorem p11_d3_facet :
@@ -308,7 +308,7 @@ theorem p11_d3_facet :
     · rw [ht0 9  9  9  (by decide) (by simp)]; linarith only [hv9, hv5]
     · rw [ht0 10 10 10 (by decide) (by simp)]; linarith only [hv10, hv5]
 
-/-- At `p = 11`, `m(3) = m(4) = true` (`σ = 4`) violates validity at `d = 4` on
+/-- At `p = 11`, the mask supported exactly on `{3, 4}` (`σ = 4`) violates validity at `d = 4` on
 `(10, 10, 10, 3)` with slack `11`, hence fails `IsValidBlockClass`. -/
 theorem p11_d4_violation :
     ¬ IsValidBlockClass 11 m11Mask (4 : ZMod 11) ∧

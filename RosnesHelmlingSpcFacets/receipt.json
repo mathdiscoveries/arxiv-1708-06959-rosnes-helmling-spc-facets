@@ -1,7 +1,8 @@
 {
   "status": "PASS",
   "verify_file": "RosnesHelmlingSpcFacets/Verify.lean",
-  "print_axioms_statements": 37,
+  "declarations_verified": 37,
+  "axioms_stdout_sha256": "cc3371ddcc51c6ed4e4aa3b92cf61babc4214c025f32d5ce0dd041cdd2dee758",
   "kernel_bound": true,
   "spec_footguns": [
     {
@@ -184,588 +185,6 @@
     },
     "errors": []
   },
-  "target": "RosnesHelmlingSpcFacets",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "RosnesHelmlingSpcFacets/Sanity.lean",
-  "source_files": 10,
-  "sources_sha256": "7f9a2d93b9ddad3b84c06ffaf9056f964f642c3b28485a0fec7dbb6c3b4dcba3",
-  "per_file_sha256": {
-    "RosnesHelmlingSpcFacets.lean": "3602667a31385e84038002344634312f578a168c10515f034b665ef435a35829",
-    "RosnesHelmlingSpcFacets/Assembly.lean": "e609c82db2907edc159a8c011e7c9aa30941887e2aed6fe6cf6e0ac3ef1edcaa",
-    "RosnesHelmlingSpcFacets/Basic.lean": "210fc0e8b2f31afaa8b0466d05ad84750e8151b6e9c11eab80124243bd0cf770",
-    "RosnesHelmlingSpcFacets/CaseB.lean": "4977ee0e82acb0db564ee7ecdaacc63cced079ade83070a167d28840300fc93e",
-    "RosnesHelmlingSpcFacets/Census.lean": "4d2dcdfc06043c40ea822c4df1b681bc19eaa8416fd2c236802e518fe1a48ce7",
-    "RosnesHelmlingSpcFacets/Defs.lean": "18822e2bb5503c46b22b13412e83fe34549695ffb9544e16fc675ecfc6ca3092",
-    "RosnesHelmlingSpcFacets/Sanity.lean": "4c655d1ee1ee71b636f50ad0b00d711c2e431dfd457fe219d646434bb8ff9b46",
-    "RosnesHelmlingSpcFacets/TargetBridge.lean": "2bb910422f9968c368bcd85a3029f58d8924c0908d069998ccac33b272007b5a",
-    "RosnesHelmlingSpcFacets/Verify.lean": "8b942f00cf7433d05c2fbc12856d1ea9dac36305d699e8c59225b04063e0bc05",
-    "RosnesHelmlingSpcFacets/WitnessP11.lean": "7d029819c628e12c3cf54f1fd36bbc909de67404821156c37a95eb6a6d2d9f7b"
-  },
-  "inputs_sha256": {
-    "RosnesHelmlingSpcFacets/Verify.lean": "8b942f00cf7433d05c2fbc12856d1ea9dac36305d699e8c59225b04063e0bc05",
-    "RosnesHelmlingSpcFacets.lean": "3602667a31385e84038002344634312f578a168c10515f034b665ef435a35829",
-    "RosnesHelmlingSpcFacets/Assembly.lean": "e609c82db2907edc159a8c011e7c9aa30941887e2aed6fe6cf6e0ac3ef1edcaa",
-    "RosnesHelmlingSpcFacets/Basic.lean": "210fc0e8b2f31afaa8b0466d05ad84750e8151b6e9c11eab80124243bd0cf770",
-    "RosnesHelmlingSpcFacets/CaseB.lean": "4977ee0e82acb0db564ee7ecdaacc63cced079ade83070a167d28840300fc93e",
-    "RosnesHelmlingSpcFacets/Census.lean": "4d2dcdfc06043c40ea822c4df1b681bc19eaa8416fd2c236802e518fe1a48ce7",
-    "RosnesHelmlingSpcFacets/Defs.lean": "18822e2bb5503c46b22b13412e83fe34549695ffb9544e16fc675ecfc6ca3092",
-    "RosnesHelmlingSpcFacets/TargetBridge.lean": "2bb910422f9968c368bcd85a3029f58d8924c0908d069998ccac33b272007b5a",
-    "RosnesHelmlingSpcFacets/WitnessP11.lean": "7d029819c628e12c3cf54f1fd36bbc909de67404821156c37a95eb6a6d2d9f7b",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "cc00d07aad1c5e482146b511b6727c590055923015d675305fa4303f9142e5ec"
-  },
-  "per_file_code_signatures": {
-    "RosnesHelmlingSpcFacets.lean": {
-      "code_sha256": "f4018ece6b714d1d4df01134990c01ef2ecfb5d03047771ef5edfdd5777c5aaf",
-      "code_lines": 8,
-      "doc_slots": [],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RosnesHelmlingSpcFacets/Assembly.lean": {
-      "code_sha256": "cb0d4cb66d0ee6b38f4e2b54574158d07b47b9aa05715416dbd030bf259a8ef4",
-      "code_lines": 624,
-      "doc_slots": [
-        [
-          22,
-          false,
-          "mod_doc"
-        ],
-        [
-          544,
-          false,
-          "decl_doc"
-        ],
-        [
-          555,
-          false,
-          "decl_doc"
-        ],
-        [
-          568,
-          false,
-          "decl_doc"
-        ],
-        [
-          578,
-          false,
-          "decl_doc"
-        ],
-        [
-          586,
-          false,
-          "decl_doc"
-        ],
-        [
-          607,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RosnesHelmlingSpcFacets/Basic.lean": {
-      "code_sha256": "c4e2fc0e948f1494a9a77e27fec5296d0ad52d1e92074ab62a9106fe921b3d9a",
-      "code_lines": 235,
-      "doc_slots": [
-        [
-          10,
-          false,
-          "mod_doc"
-        ],
-        [
-          73,
-          false,
-          "decl_doc"
-        ],
-        [
-          78,
-          false,
-          "decl_doc"
-        ],
-        [
-          154,
-          false,
-          "decl_doc"
-        ],
-        [
-          192,
-          false,
-          "decl_doc"
-        ],
-        [
-          223,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RosnesHelmlingSpcFacets/CaseB.lean": {
-      "code_sha256": "92cf3a9903d8fd81f1fc8a366f9ba0342ffa5b60d30ff0036e43a9bbc702f356",
-      "code_lines": 268,
-      "doc_slots": [
-        [
-          7,
-          false,
-          "mod_doc"
-        ],
-        [
-          246,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RosnesHelmlingSpcFacets/Census.lean": {
-      "code_sha256": "826c94470c63ba7e4dca05f8714867899eaaa1018e75be964819c41e0c625043",
-      "code_lines": 1441,
-      "doc_slots": [
-        [
-          19,
-          false,
-          "mod_doc"
-        ],
-        [
-          159,
-          false,
-          "decl_doc"
-        ],
-        [
-          630,
-          false,
-          "decl_doc"
-        ],
-        [
-          949,
-          false,
-          "mod_doc"
-        ],
-        [
-          1400,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RosnesHelmlingSpcFacets/Defs.lean": {
-      "code_sha256": "910fb2b0c0200f44c1a4028eed1d93e6bf17cdd7c2f7479268e0ee86dda72ca4",
-      "code_lines": 38,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RosnesHelmlingSpcFacets/Sanity.lean": {
-      "code_sha256": "014fe9030f6237e9ec40803c58491682da13a3349d25a9c41902b72be45fd07d",
-      "code_lines": 190,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          11,
-          false,
-          "decl_doc"
-        ],
-        [
-          13,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "decl_doc"
-        ],
-        [
-          17,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          23,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          31,
-          false,
-          "decl_doc"
-        ],
-        [
-          38,
-          false,
-          "decl_doc"
-        ],
-        [
-          43,
-          false,
-          "decl_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          51,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          85,
-          false,
-          "decl_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ],
-        [
-          99,
-          false,
-          "decl_doc"
-        ],
-        [
-          109,
-          false,
-          "decl_doc"
-        ],
-        [
-          115,
-          false,
-          "decl_doc"
-        ],
-        [
-          122,
-          false,
-          "decl_doc"
-        ],
-        [
-          131,
-          false,
-          "decl_doc"
-        ],
-        [
-          134,
-          false,
-          "decl_doc"
-        ],
-        [
-          139,
-          false,
-          "decl_doc"
-        ],
-        [
-          144,
-          false,
-          "decl_doc"
-        ],
-        [
-          148,
-          false,
-          "decl_doc"
-        ],
-        [
-          157,
-          false,
-          "decl_doc"
-        ],
-        [
-          162,
-          false,
-          "decl_doc"
-        ],
-        [
-          167,
-          false,
-          "decl_doc"
-        ],
-        [
-          174,
-          false,
-          "decl_doc"
-        ],
-        [
-          179,
-          false,
-          "decl_doc"
-        ],
-        [
-          184,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RosnesHelmlingSpcFacets/TargetBridge.lean": {
-      "code_sha256": "7e97fc2ce3d529d1854cf8bb5f9c2f1022907e4dc1f1957acda801d4f5c7f2d5",
-      "code_lines": 87,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          4,
-          false,
-          "decl_doc"
-        ],
-        [
-          6,
-          false,
-          "decl_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          10,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          20,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          60,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RosnesHelmlingSpcFacets/Verify.lean": {
-      "code_sha256": "7d1249800168c404f51ae1414b73b61f6faa56f748c073d247b76d68574d17f2",
-      "code_lines": 39,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "RosnesHelmlingSpcFacets/WitnessP11.lean": {
-      "code_sha256": "52c25a30acbd0b326095713034b595dc1f3f5dd32429f85b1a09cc92caaf27b5",
-      "code_lines": 313,
-      "doc_slots": [
-        [
-          6,
-          false,
-          "mod_doc"
-        ],
-        [
-          8,
-          false,
-          "decl_doc"
-        ],
-        [
-          86,
-          false,
-          "decl_doc"
-        ],
-        [
-          118,
-          false,
-          "decl_doc"
-        ],
-        [
-          263,
-          false,
-          "decl_doc"
-        ],
-        [
-          292,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "cc00d07aad1c5e482146b511b6727c590055923015d675305fa4303f9142e5ec",
-    "lakefile.toml": "33f604cce370d0a7b17cb57d031edcf9f4dd47b8e3cd8d6610a43cab48a09fc5"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "RosnesHelmlingSpcFacets.Sanity.tBlock_p3_zero_two_one_ne_zero",
-      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4_ne_zero",
-      "RosnesHelmlingSpcFacets.Sanity.cwDiff_p3_nonzero_entry",
-      "RosnesHelmlingSpcFacets.Sanity.isSigma_p3_zero",
-      "RosnesHelmlingSpcFacets.Sanity.t0_p3_zero_two",
-      "RosnesHelmlingSpcFacets.Sanity.cwDiff_p3_zero_origin",
-      "RosnesHelmlingSpcFacets.Sanity.isValidBlockClass_p3_zero",
-      "RosnesHelmlingSpcFacets.Sanity.isSymmetricBlockClass_p3_zero",
-      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4",
-      "RosnesHelmlingSpcFacets.Sanity.not_isFacetDefiningAt_p3_d3_single",
-      "RosnesHelmlingSpcFacets.Sanity.isSigma_p11_witness",
-      "RosnesHelmlingSpcFacets.Sanity.not_isSymmetricBlockClass_p11_witness",
-      "RosnesHelmlingSpcFacets.Sanity.const_two_not_mem_tightDiffSet_p3_d3",
-      "RosnesHelmlingSpcFacets.Sanity.isFacetDefiningAt_p3_d3_zero",
-      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d3_tight",
-      "RosnesHelmlingSpcFacets.Sanity.not_isSigma_p3_zero_at_0",
-      "RosnesHelmlingSpcFacets.Sanity.isFacetDefiningAt_p11_witness_d3",
-      "RosnesHelmlingSpcFacets.Sanity.t0_p3_zero_two_ne_zero",
-      "RosnesHelmlingSpcFacets.Sanity.witness_rosnes_helmling_facet_iff_symmetric",
-      "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3",
-      "RosnesHelmlingSpcFacets.Sanity.isValidBlockClass_p3_single",
-      "RosnesHelmlingSpcFacets.Sanity.tBlock_p3_zero_two_one",
-      "RosnesHelmlingSpcFacets.Sanity.witness_reduced_lower_subset_counts",
-      "RosnesHelmlingSpcFacets.Sanity.witness_isValidBlockClass_iff_not_mem_closure",
-      "RosnesHelmlingSpcFacets.Sanity.not_isSymmetricBlockClass_p3_single",
-      "RosnesHelmlingSpcFacets.Sanity.not_isValidBlockClass_p11_witness",
-      "RosnesHelmlingSpcFacets.Sanity.isSigma_p3_single",
-      "RosnesHelmlingSpcFacets.Sanity.witness_caseB_iff_alternating_mask",
-      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d3_ne_zero"
-    ],
-    "nonvacuous_witnesses": 4,
-    "positive_tests": 14,
-    "negative_tests": 11,
-    "errors": []
-  },
-  "declarations_verified": 37,
-  "axioms_stdout_sha256": "cc3371ddcc51c6ed4e4aa3b92cf61babc4214c025f32d5ce0dd041cdd2dee758",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -848,9 +267,10 @@
       "RosnesHelmlingSpcFacets.tightDiffSet (RosnesHelmlingSpcFacets.Defs)"
     ],
     "custom_definition_count": 37,
-    "spec_comparator_checked": 16,
+    "spec_comparator_checked": 19,
     "spec_comparator_theorems_checked": 6,
-    "spec_comparator_definitions_checked": 10,
+    "spec_comparator_definitions_checked": 13,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -1484,5 +904,585 @@
         "RosnesHelmlingSpcFacets.Sanity.tBlock_p3_zero_two_one_ne_zero"
       ]
     }
+  },
+  "target": "RosnesHelmlingSpcFacets",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "RosnesHelmlingSpcFacets/Sanity.lean",
+  "source_files": 10,
+  "sources_sha256": "bbf4415a26a586415ce7179c56c460d1edd03a986035c4c62af93fd1c7a93af1",
+  "per_file_sha256": {
+    "RosnesHelmlingSpcFacets.lean": "3602667a31385e84038002344634312f578a168c10515f034b665ef435a35829",
+    "RosnesHelmlingSpcFacets/Assembly.lean": "32e535cd0f271b34ba806b942756d3c5b1a67695eb63311488fae88a03eb564d",
+    "RosnesHelmlingSpcFacets/Basic.lean": "210fc0e8b2f31afaa8b0466d05ad84750e8151b6e9c11eab80124243bd0cf770",
+    "RosnesHelmlingSpcFacets/CaseB.lean": "193478cd75fe01895bff7d197f1a86a67132cb322ddb7151facf8ef46e73bb9e",
+    "RosnesHelmlingSpcFacets/Census.lean": "4d2dcdfc06043c40ea822c4df1b681bc19eaa8416fd2c236802e518fe1a48ce7",
+    "RosnesHelmlingSpcFacets/Defs.lean": "da9bd963e238113b9338de4b293496cf317f49e9ec48c0a7c479ea18f49e3ed5",
+    "RosnesHelmlingSpcFacets/Sanity.lean": "a4fad2050f758b81257cd688e01e6fec9ca98e0b1d31dd8fb785e3d8e89e41e8",
+    "RosnesHelmlingSpcFacets/TargetBridge.lean": "2bb910422f9968c368bcd85a3029f58d8924c0908d069998ccac33b272007b5a",
+    "RosnesHelmlingSpcFacets/Verify.lean": "8b942f00cf7433d05c2fbc12856d1ea9dac36305d699e8c59225b04063e0bc05",
+    "RosnesHelmlingSpcFacets/WitnessP11.lean": "928b40be65cdd15a4a7ed22b4b139365faf43b06ee6fd4ae77eeb9a3cabfe12b"
+  },
+  "inputs_sha256": {
+    "RosnesHelmlingSpcFacets/Verify.lean": "8b942f00cf7433d05c2fbc12856d1ea9dac36305d699e8c59225b04063e0bc05",
+    "RosnesHelmlingSpcFacets.lean": "3602667a31385e84038002344634312f578a168c10515f034b665ef435a35829",
+    "RosnesHelmlingSpcFacets/Assembly.lean": "32e535cd0f271b34ba806b942756d3c5b1a67695eb63311488fae88a03eb564d",
+    "RosnesHelmlingSpcFacets/Basic.lean": "210fc0e8b2f31afaa8b0466d05ad84750e8151b6e9c11eab80124243bd0cf770",
+    "RosnesHelmlingSpcFacets/CaseB.lean": "193478cd75fe01895bff7d197f1a86a67132cb322ddb7151facf8ef46e73bb9e",
+    "RosnesHelmlingSpcFacets/Census.lean": "4d2dcdfc06043c40ea822c4df1b681bc19eaa8416fd2c236802e518fe1a48ce7",
+    "RosnesHelmlingSpcFacets/Defs.lean": "da9bd963e238113b9338de4b293496cf317f49e9ec48c0a7c479ea18f49e3ed5",
+    "RosnesHelmlingSpcFacets/TargetBridge.lean": "2bb910422f9968c368bcd85a3029f58d8924c0908d069998ccac33b272007b5a",
+    "RosnesHelmlingSpcFacets/WitnessP11.lean": "928b40be65cdd15a4a7ed22b4b139365faf43b06ee6fd4ae77eeb9a3cabfe12b",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "cc00d07aad1c5e482146b511b6727c590055923015d675305fa4303f9142e5ec"
+  },
+  "per_file_code_signatures": {
+    "RosnesHelmlingSpcFacets.lean": {
+      "code_sha256": "f4018ece6b714d1d4df01134990c01ef2ecfb5d03047771ef5edfdd5777c5aaf",
+      "code_lines": 8,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Assembly.lean": {
+      "code_sha256": "cb0d4cb66d0ee6b38f4e2b54574158d07b47b9aa05715416dbd030bf259a8ef4",
+      "code_lines": 624,
+      "doc_slots": [
+        [
+          22,
+          false,
+          "mod_doc"
+        ],
+        [
+          544,
+          false,
+          "decl_doc"
+        ],
+        [
+          555,
+          false,
+          "decl_doc"
+        ],
+        [
+          568,
+          false,
+          "decl_doc"
+        ],
+        [
+          578,
+          false,
+          "decl_doc"
+        ],
+        [
+          586,
+          false,
+          "decl_doc"
+        ],
+        [
+          607,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Basic.lean": {
+      "code_sha256": "c4e2fc0e948f1494a9a77e27fec5296d0ad52d1e92074ab62a9106fe921b3d9a",
+      "code_lines": 235,
+      "doc_slots": [
+        [
+          10,
+          false,
+          "mod_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          192,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/CaseB.lean": {
+      "code_sha256": "92cf3a9903d8fd81f1fc8a366f9ba0342ffa5b60d30ff0036e43a9bbc702f356",
+      "code_lines": 268,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          246,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Census.lean": {
+      "code_sha256": "826c94470c63ba7e4dca05f8714867899eaaa1018e75be964819c41e0c625043",
+      "code_lines": 1441,
+      "doc_slots": [
+        [
+          19,
+          false,
+          "mod_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          630,
+          false,
+          "decl_doc"
+        ],
+        [
+          949,
+          false,
+          "mod_doc"
+        ],
+        [
+          1400,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Defs.lean": {
+      "code_sha256": "910fb2b0c0200f44c1a4028eed1d93e6bf17cdd7c2f7479268e0ee86dda72ca4",
+      "code_lines": 38,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Sanity.lean": {
+      "code_sha256": "014fe9030f6237e9ec40803c58491682da13a3349d25a9c41902b72be45fd07d",
+      "code_lines": 190,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          122,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          134,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          144,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/TargetBridge.lean": {
+      "code_sha256": "7e97fc2ce3d529d1854cf8bb5f9c2f1022907e4dc1f1957acda801d4f5c7f2d5",
+      "code_lines": 87,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/Verify.lean": {
+      "code_sha256": "7d1249800168c404f51ae1414b73b61f6faa56f748c073d247b76d68574d17f2",
+      "code_lines": 39,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "RosnesHelmlingSpcFacets/WitnessP11.lean": {
+      "code_sha256": "52c25a30acbd0b326095713034b595dc1f3f5dd32429f85b1a09cc92caaf27b5",
+      "code_lines": 313,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "cc00d07aad1c5e482146b511b6727c590055923015d675305fa4303f9142e5ec",
+    "lakefile.toml": "33f604cce370d0a7b17cb57d031edcf9f4dd47b8e3cd8d6610a43cab48a09fc5"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "RosnesHelmlingSpcFacets.Sanity.tBlock_p3_zero_two_one_ne_zero",
+      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4_ne_zero",
+      "RosnesHelmlingSpcFacets.Sanity.cwDiff_p3_nonzero_entry",
+      "RosnesHelmlingSpcFacets.Sanity.isSigma_p3_zero",
+      "RosnesHelmlingSpcFacets.Sanity.t0_p3_zero_two",
+      "RosnesHelmlingSpcFacets.Sanity.cwDiff_p3_zero_origin",
+      "RosnesHelmlingSpcFacets.Sanity.isValidBlockClass_p3_zero",
+      "RosnesHelmlingSpcFacets.Sanity.isSymmetricBlockClass_p3_zero",
+      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d4",
+      "RosnesHelmlingSpcFacets.Sanity.not_isFacetDefiningAt_p3_d3_single",
+      "RosnesHelmlingSpcFacets.Sanity.isSigma_p11_witness",
+      "RosnesHelmlingSpcFacets.Sanity.not_isSymmetricBlockClass_p11_witness",
+      "RosnesHelmlingSpcFacets.Sanity.const_two_not_mem_tightDiffSet_p3_d3",
+      "RosnesHelmlingSpcFacets.Sanity.isFacetDefiningAt_p3_d3_zero",
+      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d3_tight",
+      "RosnesHelmlingSpcFacets.Sanity.not_isSigma_p3_zero_at_0",
+      "RosnesHelmlingSpcFacets.Sanity.isFacetDefiningAt_p11_witness_d3",
+      "RosnesHelmlingSpcFacets.Sanity.t0_p3_zero_two_ne_zero",
+      "RosnesHelmlingSpcFacets.Sanity.witness_rosnes_helmling_facet_iff_symmetric",
+      "RosnesHelmlingSpcFacets.Sanity.zero_mem_tightDiffSet_p3_d3",
+      "RosnesHelmlingSpcFacets.Sanity.isValidBlockClass_p3_single",
+      "RosnesHelmlingSpcFacets.Sanity.tBlock_p3_zero_two_one",
+      "RosnesHelmlingSpcFacets.Sanity.witness_reduced_lower_subset_counts",
+      "RosnesHelmlingSpcFacets.Sanity.witness_isValidBlockClass_iff_not_mem_closure",
+      "RosnesHelmlingSpcFacets.Sanity.not_isSymmetricBlockClass_p3_single",
+      "RosnesHelmlingSpcFacets.Sanity.not_isValidBlockClass_p11_witness",
+      "RosnesHelmlingSpcFacets.Sanity.isSigma_p3_single",
+      "RosnesHelmlingSpcFacets.Sanity.witness_caseB_iff_alternating_mask",
+      "RosnesHelmlingSpcFacets.Sanity.blockSlack_p11_witness_d3_ne_zero"
+    ],
+    "nonvacuous_witnesses": 4,
+    "positive_tests": 14,
+    "negative_tests": 11,
+    "errors": []
   }
 }

@@ -49,9 +49,10 @@ def blockSlack (p d : ℕ) [NeZero p] (hd : 1 ≤ d) (m : ZMod p → Bool) (σ :
   (∑ i : Fin (d - 1), tBlock p m σ (c ⟨i.1, Nat.lt_of_lt_of_le i.2 (Nat.sub_le d 1)⟩)) +
     tBlock p m 0 (c ⟨d - 1, Nat.sub_lt (Nat.lt_of_lt_of_le Nat.zero_lt_one hd) Nat.zero_lt_one⟩)
 
-/-- A basic building block class `T^m` is *valid* if `m 0 = false` and every induced
-inequality is valid on the length-`d` all-ones SPC code for all `d ≥ 3`
-(Definition 12 and Theorem 2 of `arXiv:1708.06959v2`). -/
+/-- A basic building block class `T^m` is *valid* if `m 0 = false` and the canonical
+inequality has nonpositive slack (`blockSlack ≤ 0`) on the length-`d` all-ones SPC code for all
+`d ≥ 3` (related to the full inequality family via cited Definition 12 and Theorem 2 of
+`arXiv:1708.06959v2`, outside Lean). -/
 def IsValidBlockClass (p : ℕ) [NeZero p] (m : ZMod p → Bool) (σ : ZMod p) : Prop :=
   m 0 = false ∧
   ∀ (d : ℕ) (hd : 3 ≤ d) (c : Fin d → ZMod p),

@@ -45,8 +45,8 @@ Linear Codes Over Prime Fields*, `arXiv:1708.06959v2` (and *IEEE Trans. Info. Th
 - `valid_and_symmetric_counts_le_19`: exact valid and raw valid-symmetric block class counts
   directly on `IsSigma`, `IsValidBlockClass`, and `IsSymmetricBlockClass` for all seven odd primes
   $3 \le p \le 19$.
-- `caseB_iff_alternating_mask`: all-prime characterization of Case B of the opposite-weight
-  dichotomy as precisely the alternating mask $m'(j) = (j.\mathrm{val} \bmod 2 = 1)$ with
+- `caseB_iff_alternating_mask`: for every odd prime `p ≥ 3`, Case B of the opposite-weight
+  dichotomy holds precisely for the alternating mask $m'(j) = (j.\mathrm{val} \bmod 2 = 1)$ with
   $\sigma = -2$, peak $2p - 2$, and step identity $t^m_{0, x - 2} = t^m_{0, x} - 2$ for $x \ne 0$.
 -/
 
@@ -278,7 +278,7 @@ theorem valid_and_symmetric_counts_le_19 :
   sorry
 
 /--
-**All-Prime Case B Characterization:**
+**Case B Characterization for Odd Primes:**
 For every odd prime $p \ge 3$, a basic building block class $(m, \sigma)$ satisfies Case B of the
 opposite-weight dichotomy ($m(0) = \mathrm{false}$, `IsSymmetricBlockClass`, and
 $t^m_{0, a} + t^m_{0, -a} = 2p$ for all $a \ne 0$) if and only if $m$ is the alternating mask

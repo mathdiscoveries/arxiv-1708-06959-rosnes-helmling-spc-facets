@@ -18,7 +18,7 @@ Affirmative and negative unit tests for all nine domain definitions in `Challeng
 (`t0`, `tBlock`, `IsSigma`, `blockSlack`, `IsValidBlockClass`, `IsSymmetricBlockClass`,
 `cwDiff`, `tightDiffSet`, `IsFacetDefiningAt`), the explicit hypothesis-satisfiability
 witness for `rosnes_helmling_facet_iff_symmetric`, the valid non-symmetric `p = 3` class
-`m(2) = true` (`σ = 2`), and the `p = 11` non-symmetric class `m(3) = m(4) = true` (`σ = 4`)
+`m(2) = true` (`σ = 2`), and the `p = 11` non-symmetric class with mask supported exactly on `{3, 4}` (`σ = 4`)
 demonstrating that all-length validity (`d' ≥ 3`) is needed because it is valid and
 facet-defining at `d = 3` (rank `29`) yet fails at `d = 4` on `(10, 10, 10, 3)` with slack `11`.
 -/
@@ -33,7 +33,7 @@ open RosnesHelmlingSpcFacets
 def m3_single (j : ZMod 3) : Bool :=
   decide (j = (2 : ZMod 3))
 
-/-- The `p = 11` non-symmetric class `m(3) = m(4) = true` (`σ = 4`). -/
+/-- The `p = 11` non-symmetric class with mask supported exactly on `{3, 4}` (`σ = 4`). -/
 def m11 (j : ZMod 11) : Bool :=
   decide (j = (3 : ZMod 11) ∨ j = (4 : ZMod 11))
 
@@ -195,12 +195,12 @@ theorem witness_rosnes_helmling_facet_iff_symmetric :
   refine ⟨3, hpf, by omega, 3, by omega, fun _ => false, (2 : ZMod 3),
     isSigma_p3_zero, isValidBlockClass_p3_zero, trivial⟩
 
-/-- Affirmative `IsSigma` check for the `p = 11` class `m(3) = m(4) = true` (`σ = 4`). -/
+/-- Affirmative `IsSigma` check for the `p = 11` class with mask supported exactly on `{3, 4}` (`σ = 4`). -/
 theorem isSigma_p11_witness : IsSigma 11 m11 (4 : ZMod 11) := by
   intro j
   fin_cases j <;> decide
 
-/-- Negative `IsSymmetricBlockClass` check for `p = 11`, `m(3) = m(4) = true`, `σ = 4`
+/-- Negative `IsSymmetricBlockClass` check for the mask supported exactly on `{3, 4}` at `p = 11` with `σ = 4`
 (value `13 = 15 - 2` is not attained by `t0`). -/
 theorem not_isSymmetricBlockClass_p11_witness :
     ¬ IsSymmetricBlockClass 11 m11 (4 : ZMod 11) := by
@@ -221,7 +221,7 @@ theorem blockSlack_p11_witness_d4_ne_zero :
   rw [blockSlack_p11_witness_d4]
   decide
 
-/-- Negative `IsValidBlockClass` check for `p = 11`, `m(3) = m(4) = true`, `σ = 4`:
+/-- Negative `IsValidBlockClass` check for the mask supported exactly on `{3, 4}` at `p = 11` with `σ = 4`:
 violated at `d = 4` by `(10, 10, 10, 3)` with slack `11 > 0`. -/
 theorem not_isValidBlockClass_p11_witness :
     ¬ IsValidBlockClass 11 m11 (4 : ZMod 11) := by

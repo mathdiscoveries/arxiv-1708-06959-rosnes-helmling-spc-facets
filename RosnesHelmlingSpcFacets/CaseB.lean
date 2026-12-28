@@ -13,7 +13,7 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.Ring
 
 /-!
-# All-Prime Case B Characterization (`RosnesHelmlingSpcFacets.CaseB`)
+# Case B Characterization for Odd Primes (`RosnesHelmlingSpcFacets.CaseB`)
 
 Proves that for every odd prime `p ≥ 3`, Case B of the opposite-weight dichotomy
 (`m 0 = false`, `IsSymmetricBlockClass p m σ`, and `t0 p m a + t0 p m (-a) = 2 * p`
@@ -273,7 +273,7 @@ private lemma alternating_properties
   exact ⟨hm0, hsym, hB, hpeak, hstep, hsig, hval⟩
 
 /--
-**All-Prime Case B Characterization:**
+**Case B Characterization for Odd Primes:**
 For every odd prime $p \ge 3$, a basic building block class $(m, \sigma)$ satisfies Case B of the
 opposite-weight dichotomy ($m(0) = \mathrm{false}$, `IsSymmetricBlockClass`, and
 $t^m_{0, a} + t^m_{0, -a} = 2p$ for all $a \ne 0$) if and only if $m$ is the alternating mask
