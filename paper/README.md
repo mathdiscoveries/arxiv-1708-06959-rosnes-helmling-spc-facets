@@ -12,14 +12,19 @@ These are the programs of the paper, with the files they read and write. The Lea
 
 ## What rests on a program
 
-The paper's list of its claims ties no statement to a program.
+
+The paper lists these external checks.
+
+- `paper/compute.py` checks the hypothesis None: no Lean theorem depends on this script. In exact integer and rational arithmetic outside Lean it recounts the valid and the raw valid symmetric classes for the odd primes 3 <= p <= 19 by a shortest-path validity search on every mask m with m(0) = false, derives the unique counts of Table III with the cited relabeling of Proposition 4 (the almost doubly-symmetric row is not recounted), audits tight-difference ranks for 14 pairs (p, d) with d <= 6, and recomputes the p = 11 example.
 
 ## How to run
 
-Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
+Start Python programs with `python3` from the directory containing the program.
+The timed programs ran in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte. Pictures were not compared: they, their file sizes and their checksums depend on the drawing library.
+The timed runs used Python 3.11.2.
 The Python import scan found matplotlib, numpy.
 
-These files belong to the edition 2026-12-28-v6 of the paper.
+These files belong to the edition 2026-12-30-v7 of the paper.
 
 ## Checksums
 
