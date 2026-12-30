@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this Lean 4 formalization, please cite it as below."
-title: "Proof of Rosnes-Helmling Conjecture 1 on Facet-Defining Building Block Classes for Prime-Field SPC Codeword Polytopes (p >= 3, d >= 3)"
+title: "Proof of Rosnes–Helmling Conjecture 1 on prime-field SPC codeword polytope facets"
 type: software
 authors:
   - family-names: Hughes

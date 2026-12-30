@@ -1,4 +1,4 @@
-# RosnesHelmlingSpcFacets (Lean 4.35.0 + Mathlib v4.35.0)
+# Proof of Rosnes–Helmling Conjecture 1 on prime-field SPC codeword polytope facets (Lean 4.35.0 + Mathlib v4.35.0)
 
 > **Disclosure:** Generated and mechanically checked by AI systems. No human mathematician has yet refereed the proof.
 

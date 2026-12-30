@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Proof of Rosnes-Helmling Conjecture 1 on Facet-Defining Building Block Classes for Prime-Field SPC Codeword Polytopes (p >= 3, d >= 3)"
+  name: "Proof of Rosnes–Helmling Conjecture 1 on prime-field SPC codeword polytope facets"
   description: "For every odd prime p >= 3, every code length d >= 3, and every valid basic building block class T^m over F_p with maximizer sigma of t^m_{0,j} = [j]_Z + m(j)p (Rosnes and Helmling, arXiv:1708.06959v2), Lean proves that the canonical tight codeword differences span the facet dimension d(p-1) - 1 of the embedded all-ones SPC codeword polytope P_d if and only if T^m is symmetric. Cited results of that paper, not formalized here, carry this criterion to every inequality of the class, which gives Conjecture 1. The 6 compared theorems are this biconditional, the p = 11 length-3 rank-29 / length-4 failure counterexample, the additive-monoid validity criterion, the reduced lower-subset counts, the exact (valid, raw valid-symmetric) class counts for all seven odd primes 3 <= p <= 19, and the Case B characterization for every odd prime p >= 3, with zero sorry in the proved solution and library, zero native_decide, and standard axioms only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/arxiv-1708-06959-rosnes-helmling-spc-facets"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["94B05", "52B12", "90C57"]
 
 sources:
-  - title: "Proof of Rosnes-Helmling Conjecture 1 on Prime-Field SPC Codeword Polytope Facets (arXiv:1708.06959)"
+  - title: "Proof of Rosnes–Helmling Conjecture 1 on prime-field SPC codeword polytope facets"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25409109"
